@@ -1,3 +1,3 @@
-# Home
+## [Home](https://github.com/LF2L/Green-FabLab/wiki)
 
-* [Extrusion process](https://github.com/LF2L/Green-FabLab/wiki/Extrusion-Process-User-Manual)
+1. [Extrusion process](https://github.com/LF2L/Green-FabLab/wiki/Extrusion-Process-User-Manual)
