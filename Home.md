@@ -4,6 +4,11 @@
 
 > The main goal of this project is to recycle polymer waste in order to create feedstock for 3D printers inside of innovations spaces such as FabLabs, Makerspace etc.
 
+<video src="https://www.youtube.com/watch?time_continue=3&v=OEkksADFjP8" width="320" height="200" controls preload></video>
+
+
+
+
 ### Research approach
 
 
