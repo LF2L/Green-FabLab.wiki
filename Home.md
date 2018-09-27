@@ -7,7 +7,7 @@
 ### Research approach
 The schematic Figure [1](#image) show the main con
 
-[![Semantic description of image](https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg "Hello World")*My caption*][about.gitlab.com]
+![](https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg "Hello World")*Figure 1*
 
 
 
