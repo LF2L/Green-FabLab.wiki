@@ -4,8 +4,8 @@
 
 > The main goal of this project is to recycle polymer waste in order to create feedstock for 3D printers inside of innovations spaces such as FabLabs, Makerspace etc.
 
+[[https://github.com/LF2L/Green-FabLab/tree/master/Images/Extrusion.jpg|alt=octocat]]
 
-![Extrusion process](https://github.com/LF2L/Green-FabLab/tree/master/Images/Extrusion)
 
 [![Video](https://img.youtube.com/vi/OEkksADFjP8/0.jpg)](https://www.youtube.com/watch?v=OEkksADFjP8)
 
