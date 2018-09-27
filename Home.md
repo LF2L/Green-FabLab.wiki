@@ -6,9 +6,11 @@
 
 ### Research approach
 The schematic Figure [1](#image) show the main con
-<br><br>
-[[https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg | alt='Extrusion process au']] 
 
+<figure>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg" alt="">
+  <figcaption>somecaption</figcaption>
+</figure>
 
 ![alt text](https://img.youtube.com/vi/OEkksADFjP8/0.jpg "Title Text")
 *image_caption*
