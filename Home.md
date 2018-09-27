@@ -1,10 +1,22 @@
 ## Welcome to the Green FabLab wiki of the <br> Lorraine Fab Living Lab (LF2L)!
 
-> The main goal of this project is to recycle waste polymer in order to create feedstock for 3D printers inside of innovations spaces such as FabLabs, Makerspace etc.
+### Goal of the research
 
-
+> The main goal of this project is to recycle polymer waste in order to create feedstock for 3D printers inside of innovations spaces such as FabLabs, Makerspace etc.
 
 ### Research approach
+
+
+
+### Related projects 
+
+There initiaves throughout the internet world that have the same goal to use recycle waste for polymer. 
+Some links of related projects:
+
+- [Precious Plastic](https://preciousplastic.com).
+- [Plastic Bank](https://www.plasticbank.org/).
+- [Projects on Thingiverse](https://www.thingiverse.com/search/page:1?q=lyman&sa=&dwh=735a81b1cd5385e)
+
 
 
 
