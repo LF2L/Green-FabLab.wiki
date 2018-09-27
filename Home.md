@@ -7,7 +7,7 @@
 ### Research approach
 The schematic Figure [image](#image) show the main con
 <br><br>
-[[https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg|alt=octocat]]{#image}
+[[https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg|alt=octocat]] {#image}
 
 
 
