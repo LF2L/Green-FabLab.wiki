@@ -12,6 +12,12 @@ The schematic Figure [1](#image) show the main con
   <figcaption>somecaption</figcaption>
 </figure>
 
+
+The prototype have three main elements
+- Feeding system
+- Extrusion process
+- Collection systems
+
 ![alt text](https://img.youtube.com/vi/OEkksADFjP8/0.jpg "Title Text")
 *image_caption*
 
