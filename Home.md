@@ -7,10 +7,8 @@
 ### Research approach
 The schematic Figure [1](#image) show the main con
 
-<figure>
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg" alt="">
-  <figcaption>somecaption</figcaption>
-</figure>
+[![Semantic description of image](https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg "Hello World")*My caption*][about.gitlab.com]
+
 
 
 The prototype have three main elements
