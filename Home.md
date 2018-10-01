@@ -11,7 +11,8 @@ The schematic figure 1 showq the main technical composants for the extrusion pro
 
 ![](https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg "Hello World")*Figure 1*
 
-[![Video](https://img.youtube.com/vi/OEkksADFjP8/0.jpg)](https://drive.google.com/file/d/11iNuVqR1DiIIVLuGsh3_XpBtY_MuOU8E/preview)
+
+[[[https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Thumbnails.jpg]]](https://drive.google.com/file/d/11iNuVqR1DiIIVLuGsh3_XpBtY_MuOU8E/preview)
 
 https://drive.google.com/file/d/11iNuVqR1DiIIVLuGsh3_XpBtY_MuOU8E/view?usp=sharing
 
