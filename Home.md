@@ -14,7 +14,6 @@ The schematic figure 1 showq the main technical composants for the extrusion pro
 
 [[[https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Thumbnails.jpg]]](https://drive.google.com/file/d/11iNuVqR1DiIIVLuGsh3_XpBtY_MuOU8E/preview)
 
-https://drive.google.com/file/d/11iNuVqR1DiIIVLuGsh3_XpBtY_MuOU8E/view?usp=sharing
 
 The prototype have three main elements
 - Feeding system
