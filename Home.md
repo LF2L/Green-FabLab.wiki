@@ -5,7 +5,7 @@
 > The main goal of this project is to recycle polymer waste in order to create feedstock for 3D printers inside of innovations spaces such as FabLabs, Makerspace etc.
 
 ### Research approach
-The schematic Figure [1](#image) show the main con
+The schematic figure 1 showq the main technical composants for the extrusion process:
 
 ![](https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg "Hello World")*Figure 1*
 
