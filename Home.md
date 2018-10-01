@@ -10,7 +10,8 @@
 The schematic figure 1 shows the main technical composants for the extrusion process: <br>
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg" width="70%">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg" width="70%"><br>
+<small>Fig.1: Green FabLab at LF2L</small>
 </p>
 
 
