@@ -16,17 +16,6 @@ The prototype have three main elements
 - Extrusion process
 - Collection systems
 
-![alt text](https://img.youtube.com/vi/OEkksADFjP8/0.jpg "Title Text")
-*image_caption*
-
-
-[![Video](https://img.youtube.com/vi/OEkksADFjP8/0.jpg)](https://www.youtube.com/watch?v=OEkksADFjP8)
-
-
-
-
-
-
 
 ### Related projects 
 
