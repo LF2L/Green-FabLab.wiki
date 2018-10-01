@@ -9,7 +9,8 @@
 ### Research approach
 The schematic figure 1 showq the main technical composants for the extrusion process: <br>
 
-![](https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg "Hello World")*Figure 1*
+![](https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg "Green Fablab at LF2L"){:height="50%" width="50%"}
+*Figure 1*
 
 
 [[[https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Thumbnails.jpg]]](https://drive.google.com/file/d/11iNuVqR1DiIIVLuGsh3_XpBtY_MuOU8E/preview)
