@@ -11,11 +11,11 @@ The schematic figure 1 shows the main technical composants for the extrusion pro
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg" width="70%"><br>
+  <a href="https://drive.google.com/file/d/11iNuVqR1DiIIVLuGsh3_XpBtY_MuOU8E/preview">
+   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Thumbnails.jpg" width="70%"><br>
+  </a>
 <small>Fig.1: Green FabLab at LF2L</small>
 </p>
-
-
-[[[https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Thumbnails.jpg]]](https://drive.google.com/file/d/11iNuVqR1DiIIVLuGsh3_XpBtY_MuOU8E/preview)
 
 
 The prototype have three main elements
