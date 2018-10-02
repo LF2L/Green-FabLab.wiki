@@ -39,6 +39,9 @@ The protoype for collection systems is Filawinder (https://www.filastruder.com/p
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%C3%A9ratoire%207%20A.PNG" width="70%"><br>
 </p>
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%C3%A9ratoire%207%20B.PNG" width="70%"><br>
+</p>
  
 8) Press the middle button to finalize the calibration. 
 
