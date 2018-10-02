@@ -10,6 +10,7 @@ The protoype for collection systems is Filawinder (https://www.filastruder.com/p
 1) Turn on the 2 bottom switches. 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%C3%A9ratoire%201.PNG" width="70%"><br>
+</p>
 
 2) Press the left button, hold it down and with the potentiometer adjust the guide on the left side of the winder. 
 3) Step similar to step 2 : press the right button, hold it down and with the potentiometer adjust the guide on the right side of the winder. 
