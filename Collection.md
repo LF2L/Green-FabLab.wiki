@@ -34,8 +34,16 @@ The protoype for collection systems is Filawinder (https://www.filastruder.com/p
  
 6) Turn off the left switch (auto mode). 
 **Tip :** To calibrate the laser sensor, it is important to have a dark project or the filament to be wound so thaht the lasers can detect the wire. 
-7) Press the middle button. Pass the filament 3 times through the sensor (up and down) in less than 5 seconds. 
+
+7) Press the middle button. Pass the filament 3 times through the sensor (up and down) in less than 5 seconds.
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%C3%A9ratoire%207%20A.PNG" width="70%"><br>
+</p>
+ 
 8) Press the middle button to finalize the calibration. 
-9) Turn the left switch back on (auto mode). 
+
+9) Turn the left switch back on (auto mode).
+ 
 10) Check the correct operation of the sensor and reel by passing the filament. 
+
 11) Start winding. 
