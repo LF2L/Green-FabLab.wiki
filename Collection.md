@@ -7,4 +7,15 @@ The protoype for collection systems is Filawinder (https://www.filastruder.com/p
 
 # Protocol Filawinder
 
-Take care when you make calibration !
+1) Turn on the 2 bottom switches. 
+2) Press the left button, hold it down and with the potentiometer adjust the guide on the left side of the winder. 
+3) Step similar to step 2 : press the right button, hold it down and with the potentiometer adjust the guide on the right side of the winder. 
+4) Press the middle button, hold it down and adjust the guide with the potentiometer. Start at the right end. 
+5) Replace the potentiometer at least (from right to left). 
+6) Turn off the left switch (auto mode). 
+**Tip :** To calibrate the laser sensor, it is important to have a dark project or the filament to be wound so thaht the lasers can detect the wire. 
+7) Press the middle button. Pass the filament 3 times through the sensor (up and down) in less than 5 seconds. 
+8) Press the middle button to finalize the calibration. 
+9) Turn the left switch back on (auto mode). 
+10) Check the correct operation of the sensor and reel by passing the filament. 
+11) Start winding. 
