@@ -5,6 +5,6 @@ The protoype for collection systems is Filawinder (https://www.filastruder.com/p
 - Video for operation : https://www.youtube.com/watch?v=uWDkBzS0XFI
 
 
-# mode operatoire
+# Protocol Filawinder
 
-blza blavb blzll
+Take care when you make calibration !
