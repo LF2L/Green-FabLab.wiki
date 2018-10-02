@@ -24,9 +24,4 @@ The prototype have three main elements
 - Collection systems
 
 
-
-![blavl](https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/light-bulb-3104355.jpg)
-
 ***
-HO
-
