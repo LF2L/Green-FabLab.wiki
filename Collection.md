@@ -27,7 +27,11 @@ The protoype for collection systems is Filawinder (https://www.filastruder.com/p
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%C3%A9ratoire%204%20(1).PNG" width="70%"><br>
 </p>
 
-5) Replace the potentiometer at least (from right to left). 
+5) Replace the potentiometer at least (from right to left).
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%C3%A9ratoire%205%20(1).PNG" width="70%"><br>
+</p>
+ 
 6) Turn off the left switch (auto mode). 
 **Tip :** To calibrate the laser sensor, it is important to have a dark project or the filament to be wound so thaht the lasers can detect the wire. 
 7) Press the middle button. Pass the filament 3 times through the sensor (up and down) in less than 5 seconds. 
