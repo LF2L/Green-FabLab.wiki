@@ -37,8 +37,8 @@ The protoype for collection systems is Filawinder (https://www.filastruder.com/p
 
 7) Press the middle button. Pass the filament 3 times through the sensor (up and down) in less than 5 seconds.
 <p align="center">
- <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%C3%A9ratoire%207%20A.PNG" width="40%">  
- <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%C3%A9ratoire%207%20B.PNG" width="40%"><br>
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%C3%A9ratoire%207%20A.PNG" width="45%">  
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%C3%A9ratoire%207%20B.PNG" width="45%"><br>
 </p>
  
 8) Press the middle button to finalize the calibration. 
