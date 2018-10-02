@@ -18,6 +18,10 @@ The protoype for collection systems is Filawinder (https://www.filastruder.com/p
 </p>
 
 3) Step similar to step 2 : press the right button, hold it down and with the potentiometer adjust the guide on the right side of the winder. 
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%C3%A9ratoire%203%20(1).PNG" width="70%"><br>
+</p>
+
 4) Press the middle button, hold it down and adjust the guide with the potentiometer. Start at the right end. 
 5) Replace the potentiometer at least (from right to left). 
 6) Turn off the left switch (auto mode). 
