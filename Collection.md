@@ -45,6 +45,6 @@ The protoype for collection systems is Filawinder (https://www.filastruder.com/p
 
 9) Turn the left switch back on (auto mode).
  
-10) Check the correct operation of the sensor and reel by passing the filament. 
+10) Check the proper functioning of the sensor, the reel and the movement of the guide by passing the filament
 
 11) Start winding. 
