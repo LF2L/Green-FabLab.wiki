@@ -10,4 +10,5 @@
 
 ### Electronical Part
 The electronical part is based on :  [https://www.arduino.cc/](https://www.arduino.cc/)
-For tutorials: [https://www.arduino.cc/en/Guide/HomePage](https://www.arduino.cc/en/Guide/HomePage)
+
+- For tutorials: [https://www.arduino.cc/en/Guide/HomePage](https://www.arduino.cc/en/Guide/HomePage)
