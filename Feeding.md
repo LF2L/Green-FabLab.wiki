@@ -15,6 +15,6 @@ The electronical part is based on :  [https://www.arduino.cc/](https://www.ardui
 
 <p align="center">
    <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Sch%C3%A9ma%20%C3%A9lectrique%20.pdf"
-width="90%">
+width="70%">
 <br>
 </p>
