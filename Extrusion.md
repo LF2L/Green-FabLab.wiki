@@ -8,8 +8,8 @@
 1. Switch on the extruder, click on Start and wait until you reach the main menu. 
 
 2. To preheat the extruder : 
-        - Press T1, T2 and T3 
-        - Wait 15 minutes as shown on the display so that the extruder is at temperature 
+- Press T1, T2 and T3 
+- Wait 15 minutes as shown on the display so that the extruder is at temperature 
 
 3. Once the extruder is at the right temperature, set T1, T2 and T3 to the desired temperatures depending on the material to be extruded. 
 
