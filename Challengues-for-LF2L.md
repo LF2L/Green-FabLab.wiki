@@ -1,1 +1,1 @@
-# The challegngues for recycling at LF2L
+# The challenges for recycling at LF2L
