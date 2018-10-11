@@ -3,6 +3,16 @@
 - Website [Noztek](http://www.noztek.com/)
 - User Manual [Manual User](https://github.com/LF2L/Green-FabLab/blob/master/Extrusion/Manual%20Extruder/noztek-xcalibur-manual.pdf)
 
+## Tips for using the Xcalibur extruder 
+
+Materials to have during use: 
+- Cutting pliers for cutting the filament 
+- Adhesive tape for attaching the filament to the coil 
+- Plastic cup for feeding material to the funnel 
+- Cooled filament for laser focusing
+
+During the first extrusion, after the machine has started, allow the filament to flow until the speed, thickness and quality of the yarn are acceptable for winding. 
+
 ## Protocol Extrusion process 
 
 1. Switch on the extruder, click on Start and wait until you reach the main menu. 
@@ -32,3 +42,33 @@
 
 <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%C3%A9ratoire%20extrudeuse%206.PNG" width="90%"><br>
 </p>
+
+## Entreits 
+
+Change from ABS to ABS: 
+1.	Allow the ABS to run until the material tank is completely empty 
+2.	Fill with the new ABS to be extruded 
+3.	Allow to flow until the new ABS is obtained 
+
+ABS to PLA material:
+1.	Once the extrusion is finished with ABS, leave to heat up 
+2.	Unscrew the nozzle with a pair of pliers 
+3.	Place 3 glasses of purging material in the bottom of the material in order to evacuate all the ABS 
+4.	Remove the ABS assembly and the nozzle thread. 
+5.	Set the temperature setpoints for the PLA 
+6.	Screw the nozzle back on hot
+7.	Fill the material container with PLA 
+
+Change from PLA to PLA: 
+1.	Allow the PLA to flow until the material tank is completely empty. 
+2.	Fill with the new PLA to be extruded
+3.	Allow to flow until the new PLA is obtained 
+
+Change from PLA to ABS: 
+1.	Empty the material tank 
+2.	Leave the motor running to evacuate most of the remaining PLA in the worm screw 
+3.	Mount the temperature instructions to know how to extrude the ABS 
+4.	Once the instructions have been reached, fill the material tank with ABS 
+
+Generalization : 
+When switching from an extrusion requiring a higher temperature, it is not necessary to do a complete cleaning. On the other hand, when you want to switch from a high temperature extrusion to a lower temperature, you have to do a cleaning. 
