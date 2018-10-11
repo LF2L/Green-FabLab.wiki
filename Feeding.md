@@ -27,3 +27,43 @@ The electronical part is based on :  [https://www.arduino.cc/](https://www.ardui
 <p align="center">
  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Schema-electrique.jpg" width="90%">  
 </p>
+
+### Use of the hopper: 
+
+This equipment is controlled by an electronic box that allows the device to be operated and the time and angle of opening of the tank cap to be set. 
+
+**Electronic box - Bottom view:**
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Boitier%20%C3%A9lectronique.PNG" width="90%"><br>
+</p> 
+
+### Installation and connection of the hopper:
+
+**Step 1:** Position the hopper and connect the pipe. 
+
+**Tip:** To avoid leaks and splashing of granules, it is necessary to connect the hopper tip to a pipe that allows the granules to be fed to the extruder funnel. In addition, if the hopper is not completely in front of the extruder funnel, a pipe angle must be provided to allow the granules to slide correctly towards the extruder. 
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Etape%201%20tr%C3%A9mie.PNG" width="90%"><br>
+</p> 
+
+**Step 2:** Connect the electronic box 
+
+**Tip:** If the USB cable is not already connected, connect the USB adapter to the electronics box and connect the other end cap to another USB source (The USB end cap is the only way to power the electronics box. Be careful not to use any other port on the card as this may damage the electronic equipment.). The ON indicator lights up green if the plug is properly connected.
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Etape%202%20tr%C3%A9mie.PNG" width="90%"><br>
+</p> 
+
+**STEP 3:** Switch on the electronic box 
+
+**Tip:** Switch on the system by simply pressing the ON/OFF button. The system will activate and the LED will light up red.
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Etape%203%20tr%C3%A9mie.PNG" width="90%"><br>
+</p> 
+
+**STEP 4:** Switch off the box 
+
+**Tip:** Before switching off the extruder, switch off the electronic box. To do this, press the ON/OFF button when the hopper system is stopped. The case and LED light go out.
+
