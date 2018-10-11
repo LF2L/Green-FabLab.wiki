@@ -67,3 +67,28 @@ This equipment is controlled by an electronic box that allows the device to be o
 
 **Tip:** Before switching off the extruder, switch off the electronic box. To do this, press the ON/OFF button when the hopper system is stopped. The case and LED light go out.
 
+### Setting the "Angle" and "Time" parameters of opening : 
+
+**STEP 1:** Switch on the electronic box and check that the red LED light is on 
+Switch on the system by simply pressing the ON/OFF button. 
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Etape%203%20tr%C3%A9mie.PNG" width="90%"><br>
+</p> 
+
+**STEP 2:** Set the "Angle" and "Time" parameters
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Etape%202%20angle.PNG" width="90%"><br>
+</p> 
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Etape%202%20A%20angle.PNG" width="90%"><br>
+</p> 
+
+The right button adjusts the angle from 0 to 150° and the left button adjusts the opening time of the pellet tank from 0 to 3 seconds. 
+
+**Note:** The settings of these buttons can be made continuously even after the system has started.
+
+
+
