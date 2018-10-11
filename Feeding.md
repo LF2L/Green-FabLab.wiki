@@ -4,9 +4,9 @@ To feed the system, the device used to facilitate the feeding of granules is a h
 
 The system is powered by virgin PLA or recycled PLA. 
 
-**Virgin PLA:** Polylactic acid (Polylactic acid) is a vegetable plastic material, commonly using corn starch as a raw material. It is the main raw material of natural origin used in 3D printing. PLA is used in 3D printing and is one of the standard materials for this technology. 
+**Virgin PLA :** Polylactic acid (Polylactic acid) is a vegetable plastic material, commonly using corn starch as a raw material. It is the main raw material of natural origin used in 3D printing. PLA is used in 3D printing and is one of the standard materials for this technology. 
 
-**Recycled PLA:** The Lorraine Fab Living Lab, in accordance with European directives aimed at a circular economy in the medium term, is adopting a green and sustainable approach. The wish is to reuse this plastic by recycling it and regenerating it as suitable yarn for the platform's 3D printers. 
+**Recycled PLA :** The Lorraine Fab Living Lab, in accordance with European directives aimed at a circular economy in the medium term, is adopting a green and sustainable approach. The wish is to reuse this plastic by recycling it and regenerating it as suitable yarn for the platform's 3D printers. 
 
 The aim is to set up a system for feeding the extruder with granules, allowing a controlled flow of these granules. The hopper must be able to prevent an accumulation of granules from forming at the inlet of the auger. In addition, it is also a means of preventing blocks of granules from forming under the influence of temperature and obstructing the passage leading to the auger. 
 
@@ -20,7 +20,7 @@ The feeding system is a device used to simplify and automate the feeding of gran
 ### Electronical Part
 The electronical part is based on :  [https://www.arduino.cc/](https://www.arduino.cc/)
 
-- For tutorials: [https://www.arduino.cc/en/Guide/HomePage](https://www.arduino.cc/en/Guide/HomePage)
+- For tutorials : [https://www.arduino.cc/en/Guide/HomePage](https://www.arduino.cc/en/Guide/HomePage)
 
 **Wiring diagram electrical box** 
 
@@ -39,44 +39,44 @@ This equipment is controlled by an electronic box that allows the device to be o
 
 ### Installation and connection of the hopper
 
-**Step 1:** Position the hopper and connect the pipe. 
+**Step 1 :** Position the hopper and connect the pipe. 
 
-**Tip:** To avoid leaks and splashing of granules, it is necessary to connect the hopper tip to a pipe that allows the granules to be fed to the extruder funnel. In addition, if the hopper is not completely in front of the extruder funnel, a pipe angle must be provided to allow the granules to slide correctly towards the extruder. 
+**Tip :** To avoid leaks and splashing of granules, it is necessary to connect the hopper tip to a pipe that allows the granules to be fed to the extruder funnel. In addition, if the hopper is not completely in front of the extruder funnel, a pipe angle must be provided to allow the granules to slide correctly towards the extruder. 
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Etape%201%20tr%C3%A9mie.PNG" width="90%"><br>
 </p> 
 
-**Step 2:** Connect the electronic box 
+**Step 2 :** Connect the electronic box 
 
-**Tip:** If the USB cable is not already connected, connect the USB adapter to the electronics box and connect the other end cap to another USB source (The USB end cap is the only way to power the electronics box. Be careful not to use any other port on the card as this may damage the electronic equipment.). The ON indicator lights up green if the plug is properly connected.
+**Tip :** If the USB cable is not already connected, connect the USB adapter to the electronics box and connect the other end cap to another USB source (The USB end cap is the only way to power the electronics box. Be careful not to use any other port on the card as this may damage the electronic equipment.). The ON indicator lights up green if the plug is properly connected.
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Etape%202%20tr%C3%A9mie.PNG" width="90%"><br>
 </p> 
 
-**STEP 3:** Switch on the electronic box 
+**STEP 3 :** Switch on the electronic box 
 
-**Tip:** Switch on the system by simply pressing the ON/OFF button. The system will activate and the LED will light up red.
+**Tip :** Switch on the system by simply pressing the ON/OFF button. The system will activate and the LED will light up red.
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Etape%203%20tr%C3%A9mie.PNG" width="90%"><br>
 </p> 
 
-**STEP 4:** Switch off the box 
+**STEP 4 :** Switch off the box 
 
-**Tip:** Before switching off the extruder, switch off the electronic box. To do this, press the ON/OFF button when the hopper system is stopped. The case and LED light go out.
+**Tip :** Before switching off the extruder, switch off the electronic box. To do this, press the ON/OFF button when the hopper system is stopped. The case and LED light go out.
 
 ### Setting the "Angle" and "Time" parameters of opening  
 
-**STEP 1:** Switch on the electronic box and check that the red LED light is on 
+**STEP 1 :** Switch on the electronic box and check that the red LED light is on 
 Switch on the system by simply pressing the ON/OFF button. 
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Etape%203%20tr%C3%A9mie.PNG" width="90%"><br>
 </p> 
 
-**STEP 2:** Set the "Angle" and "Time" parameters
+**STEP 2 :** Set the "Angle" and "Time" parameters
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Etape%202%20angle.PNG" width="90%"><br>
@@ -88,7 +88,7 @@ Switch on the system by simply pressing the ON/OFF button.
 
 The right button adjusts the angle from 0 to 150° and the left button adjusts the opening time of the pellet tank from 0 to 3 seconds. 
 
-**Note:** The settings of these buttons can be made continuously even after the system has started.
+**Note :** The settings of these buttons can be made continuously even after the system has started.
 
 
 
