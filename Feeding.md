@@ -28,16 +28,16 @@ The electronical part is based on :  [https://www.arduino.cc/](https://www.ardui
  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Schema-electrique.jpg" width="90%">  
 </p>
 
-### Use of the hopper: 
+### Use of the hopper 
 
 This equipment is controlled by an electronic box that allows the device to be operated and the time and angle of opening of the tank cap to be set. 
 
-**Electronic box - Bottom view:**
+**Electronic box - Bottom view :**
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Boitier%20%C3%A9lectronique.PNG" width="90%"><br>
 </p> 
 
-### Installation and connection of the hopper:
+### Installation and connection of the hopper
 
 **Step 1:** Position the hopper and connect the pipe. 
 
@@ -67,7 +67,7 @@ This equipment is controlled by an electronic box that allows the device to be o
 
 **Tip:** Before switching off the extruder, switch off the electronic box. To do this, press the ON/OFF button when the hopper system is stopped. The case and LED light go out.
 
-### Setting the "Angle" and "Time" parameters of opening : 
+### Setting the "Angle" and "Time" parameters of opening  
 
 **STEP 1:** Switch on the electronic box and check that the red LED light is on 
 Switch on the system by simply pressing the ON/OFF button. 
