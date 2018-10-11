@@ -8,6 +8,14 @@
 ***
 
 ### Research approach
+
+The goal of the research is to adopt a green and sustainable approach. The plastic shredder and extruder are designed to produce wire coils (ideally 1.75mm in diameter) that will be reused by 3D printers. In this research two steps are essential: grinding the materials and then making the coils by extrusion. 
+
+The prototype have three main elements : 
+- Feeding system
+- Extrusion process
+- Collection systems
+
 The schematic figure 1 shows the main technical composants for the extrusion process: <br>
 
 <p align="center">
@@ -19,10 +27,6 @@ The schematic figure 1 shows the main technical composants for the extrusion pro
 </p>
 
 
-The prototype have three main elements
-- Feeding system
-- Extrusion process
-- Collection systems
 
 
 ***
