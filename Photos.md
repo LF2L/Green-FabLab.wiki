@@ -1,5 +1,12 @@
 ## Nicolas and Maxime
 <p float="left">
- <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0001.jpg"><img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0001.jpg" width="200"/></a>
-<img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0002.jpg" width="200" />
+ <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0001.jpg">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0001.jpg" width="200"/>
+ </a>
+
+ <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0001.jpg">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0001.jpg" width="200"/>
+ </a>
+
+
 </p>
