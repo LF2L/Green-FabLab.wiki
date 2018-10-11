@@ -27,8 +27,8 @@
   <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0009.jpg">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0009.jpg" width="200"/>
   </a>
-  <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-00010.jpg">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-00010.jpg" width="200"/>
+  <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0010.jpg">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0010.jpg" width="200"/>
   </a>
   <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0011.jpg">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0011.jpg" width="200"/>
