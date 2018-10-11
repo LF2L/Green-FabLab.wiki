@@ -26,15 +26,15 @@ The electronical part is based on :  [https://www.arduino.cc/](https://www.ardui
  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Partie%20%C3%A9lectrique.PNG" width="90%">  
 </p>
 
-**Digital :** These pins are outputs whose state can vary between "high" and "low". They are used in particular to control the rotation of the motor. The pins marked PWM can also be used as power supplies if their states are set to "high". 
+Digital : These pins are outputs whose state can vary between "high" and "low". They are used in particular to control the rotation of the motor. The pins marked PWM can also be used as power supplies if their states are set to "high". 
 
-**USB :** This socket allows you to connect the ARDUINO card to the PC to transfer the program. It is also used to power the ARDUINO board. 
+USB : This socket allows you to connect the ARDUINO card to the PC to transfer the program. It is also used to power the ARDUINO board. 
 
-**MICRO Controller :** This electronic component is the brain of the card. It contains the ARDUINO program. 
+MICRO Controller : This electronic component is the brain of the card. It contains the ARDUINO program. 
 
-**POWER :** Different pins to supply additional modules with 3.3V - 5V or 12V 
+POWER : Different pins to supply additional modules with 3.3V - 5V or 12V 
 
-**Analog IN :** Analog input allowing to recover the status of sensors in particular. 
+Analog IN : Analog input allowing to recover the status of sensors in particular. 
 
 - For tutorials : [https://www.arduino.cc/en/Guide/HomePage](https://www.arduino.cc/en/Guide/HomePage)
 
