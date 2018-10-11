@@ -50,7 +50,7 @@ _Change from ABS to ABS :_
 2.	Fill with the new ABS to be extruded 
 3.	Allow to flow until the new ABS is obtained 
 
-ABS to PLA material :
+_ABS to PLA material :_
 1.	Once the extrusion is finished with ABS, leave to heat up 
 2.	Unscrew the nozzle with a pair of pliers 
 3.	Place 3 glasses of purging material in the bottom of the material in order to evacuate all the ABS 
@@ -59,12 +59,12 @@ ABS to PLA material :
 6.	Screw the nozzle back on hot
 7.	Fill the material container with PLA 
 
-Change from PLA to PLA : 
+_Change from PLA to PLA :_ 
 1.	Allow the PLA to flow until the material tank is completely empty. 
 2.	Fill with the new PLA to be extruded
 3.	Allow to flow until the new PLA is obtained 
 
-Change from PLA to ABS : 
+_Change from PLA to ABS :_ 
 1.	Empty the material tank 
 2.	Leave the motor running to evacuate most of the remaining PLA in the worm screw 
 3.	Mount the temperature instructions to know how to extrude the ABS 
