@@ -45,7 +45,7 @@ During the first extrusion, after the machine has started, allow the filament to
 
 ## Entreits 
 
-==Change from ABS to ABS:==
+===Change from ABS to ABS:===
 1.	Allow the ABS to run until the material tank is completely empty 
 2.	Fill with the new ABS to be extruded 
 3.	Allow to flow until the new ABS is obtained 
