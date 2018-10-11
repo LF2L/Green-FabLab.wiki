@@ -22,6 +22,8 @@ The electronical part is based on :  [https://www.arduino.cc/](https://www.ardui
 
 - For tutorials: [https://www.arduino.cc/en/Guide/HomePage](https://www.arduino.cc/en/Guide/HomePage)
 
+##Wiring diagram electrical box 
+
 <p align="center">
  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Schema-electrique.jpg" width="90%">  
 </p>
