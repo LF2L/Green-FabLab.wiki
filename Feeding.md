@@ -2,7 +2,7 @@
 
 To feed the system, the device used to facilitate the feeding of granules is a hopper. A hopper is an inverted pyramid-shaped funnel that allows a substance to be treated to be discharged. 
 
-The system is powered by virgin Pla or recycled PLA. 
+The system is powered by virgin PLA or recycled PLA. 
 
 **Virgin PLA:** Polylactic acid (Polylactic acid) is a vegetable plastic material, commonly using corn starch as a raw material. It is the main raw material of natural origin used in 3D printing. PLA is used in 3D printing and is one of the standard materials for this technology. 
 
