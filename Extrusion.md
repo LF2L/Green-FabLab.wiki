@@ -90,7 +90,7 @@ When switching from an extrusion requiring a higher temperature, it is not neces
 ``` Perl
 Obligation to make it hot : minimum 150°C
 ``` 
-```Markdown
+```markdown
 color:red Obligation to make it hot:minimum 150°C
 
 ```
