@@ -83,6 +83,14 @@ When switching from an extrusion requiring a higher temperature, it is not neces
 <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/changement%20de%20la%20buse.PNG" width="90%"><br>
 </p>
 
+``` go
+package main
+**Obligation to do it hot (minimum 150°C)** 
+import "fmt"
+func main() {
+        fmt.Println("Hello, ä¸–ç•Œ")
+}
+```
 **Obligation to do it hot (minimum 150°C)** 
 
 <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/gant%20de%20protection.PNG" width="25%"><br>
