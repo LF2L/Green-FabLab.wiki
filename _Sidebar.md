@@ -9,3 +9,4 @@
    3. [Eudes](https://github.com/LF2L/Green-FabLab/wiki/Photos-Eudes) 
 5. [Related Projects](https://github.com/LF2L/Green-FabLab/wiki/Related-Projets) 
 6. [Challenges at LF2L](https://github.com/LF2L/Green-FabLab/wiki/Challengues-for-LF2L)
+7. [Safety](https://github.com/LF2L/Green-FabLab/wiki/Safety)
