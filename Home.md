@@ -10,7 +10,7 @@
 
 
 <p align="center">
- <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/imprimante%203D.PNG" width="90%">  
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/imprimante%203D.PNG" width="40%">  
 </p> 
 
 
