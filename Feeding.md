@@ -6,7 +6,15 @@ The system is powered by virgin PLA, recycled PLA or ABS.
 
 **Virgin PLA :** Polylactic acid (Polylactic acid) is a vegetable plastic material, commonly using corn starch as a raw material. It is the main raw material of natural origin used in 3D printing. PLA is used in 3D printing and is one of the standard materials for this technology. 
 
+<p align="center">
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/3-Eudes/GF-0061.jpg" width="40%">  
+</p>
+
 **Recycled PLA :** The Lorraine Fab Living Lab, in accordance with European directives aimed at a circular economy in the medium term, is adopting a green and sustainable approach. The wish is to reuse this plastic by recycling it and regenerating it as suitable yarn for the platform's 3D printers. 
+
+<p align="center">
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/3-Eudes/GF-0014.jpg" width="40%">  
+</p>
 
 **ABS :** Acrylonitrile Butadiene Styrene is a thermoplastic polymer with good impact resistance, relatively rigid, lightweight and moldable.  In wire form, it is used in 3D printers. 
 
@@ -25,7 +33,7 @@ The electronical part is based on :  [https://www.arduino.cc/](https://www.ardui
 **Arduino Uno :**
 
 <p align="center">
- <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Partie%20%C3%A9lectrique.PNG" width="90%">  
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Partie%20%C3%A9lectrique.PNG" width="70%">  
 </p>
 
 Digital : These pins are outputs whose state can vary between "high" and "low". They are used in particular to control the rotation of the motor. The pins marked PWM can also be used as power supplies if their states are set to "high". 
