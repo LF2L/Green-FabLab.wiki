@@ -85,7 +85,7 @@ When switching from an extrusion requiring a higher temperature, it is not neces
 
 ``` go
 package main
-**Obligation to do it hot (minimum 150°C)** 
+Obligation main to do it hot (minimum 150°C) main
 import "fmt"
 func main() {
         fmt.Println("Hello, ä¸–ç•Œ")
