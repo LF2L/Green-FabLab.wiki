@@ -26,13 +26,6 @@ The schematic figure 1 shows the main technical composants for the extrusion pro
 <small>Fig.1: Green FabLab at LF2L</small>
 </p>
 
-``` go
-package main
-System.err.println("Bonjours");
-import "fmt"
-func main() {
-        fmt.Println("Hello, ä¸–ç•Œ")
-}
-```
+
 
 ***
