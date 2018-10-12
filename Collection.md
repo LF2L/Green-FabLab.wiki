@@ -55,3 +55,10 @@ The protoype for collection systems is Filawinder (https://www.filastruder.com/p
 
 For a better understanding of the protocol here is a video explaining how to adjust the reel: https://www.youtube.com/watch?v=hblxunG4rXc
 
+**Advice for use :**
+
+- Repeat the test on the photosensitive cells of the rewinder to capture the filament each time the material and colour of the yarn to be extruded change, in order to prepare for automatic winding. To do this, once the reel is on and in manual mode, press the central push button. Then make 3 complete passes from top to bottom at the laser level with a piece of the future filament. Finally, press the central button again and switch to automatic mode. Normally if you test the passage of the filament in front of the cells, when the yarn is on the top cell, the reel turns almost stationary or is stopped and when the yarn is on the bottom cell or below, it will rotate at its maximum speed. 
+- Put a filament holding system in the axis of the level sensor because sometimes the filament comes out of the laser field and it must be put back in the hand. This is due to the jolts produced by the winding device. 
+
+
+
