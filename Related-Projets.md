@@ -13,7 +13,8 @@ Somme additional info:
 
 [![Video](https://img.youtube.com/vi/OEkksADFjP8/0.jpg)](https://www.youtube.com/watch?v=OEkksADFjP8)
 
-```<body>
+```
+<body>
 <p><font color="fuchsia">Texte en rose fuchsia.</font></p>
 </body>
 ```
