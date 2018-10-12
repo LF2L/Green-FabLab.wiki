@@ -1,5 +1,8 @@
 # Collection system
 
+The collection system is a pipe system, which collects and transports raw materials (PLA (virgin or recycled), ABS) to a single system: the extruder. The raw materials go into the extruder's worm screw, which undergoes several operations to exit in a filament; this filament goes to the reel. It allows the filament to be wound and has two functions, manual mode and automatic mode. For the automatic mode, the rewinder uses a laser with 4 photosensitive cells to identify the height of the filament and define the speed of the rewinder.
+
+
 The protoype for collection systems is Filawinder (https://www.filastruder.com/products/filawinder):
 
 - Video for operation : https://www.youtube.com/watch?v=uWDkBzS0XFI
@@ -49,3 +52,6 @@ The protoype for collection systems is Filawinder (https://www.filastruder.com/p
 10) Check the proper functioning of the sensor, the reel and the movement of the guide by passing the filament
 
 11) Start winding. 
+
+For a better understanding of the protocol here is a video explaining how to adjust the reel: https://www.youtube.com/watch?v=hblxunG4rXc
+
