@@ -84,7 +84,7 @@ When switching from an extrusion requiring a higher temperature, it is not neces
 </p>
 
 ```perl
-**Obligation to make it hot : minimum 150°C)** 
+Obligation to make it hot : minimum 150°C
 ``` 
 
 <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/gant%20de%20protection.PNG" width="25%"><br>
