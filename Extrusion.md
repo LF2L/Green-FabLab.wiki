@@ -77,3 +77,24 @@ _Change from PLA to ABS :_
 
 Generalization : 
 When switching from an extrusion requiring a higher temperature, it is not necessary to do a complete cleaning. On the other hand, when you want to switch from a high temperature extrusion to a lower temperature, you have to do a cleaning. 
+
+## Changing the filter nozzle/screen 
+
+<img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/changement%20de%20la%20buse.PNG" width="90%"><br>
+</p>
+
+Obligation to do it hot (minimum 150°C) 
+
+<img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/gant%20de%20protection.PNG" width="90%"><br>
+</p>
+
+1. Wear heat-resistant gloves 
+2. Use a 22" key 
+3. Unscrew the nozzle, and pay attention to the thread. 
+4. Remove and change the filter grid 
+5. Screw in the nozzle 
+
+For the creation of the sieve a kitchen strainer is used. However, it is advisable to have an aluminium washer machined and to make several holes to recreate the sieve of the colander. An aluminum washer will be easier to maintain. 
+
+<img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/tamis.PNG" width="90%"><br>
+</p>
