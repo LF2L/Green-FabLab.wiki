@@ -96,5 +96,5 @@ Obligation to do it hot (minimum 150°C)
 
 For the creation of the sieve a kitchen strainer is used. However, it is advisable to have an aluminium washer machined and to make several holes to recreate the sieve of the colander. An aluminum washer will be easier to maintain. 
 
-<img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/tamis.PNG" width="250%"><br>
+<img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/tamis.PNG" width="25%"><br>
 </p>
