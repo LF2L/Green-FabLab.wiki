@@ -13,3 +13,7 @@ Somme additional info:
 
 [![Video](https://img.youtube.com/vi/OEkksADFjP8/0.jpg)](https://www.youtube.com/watch?v=OEkksADFjP8)
 
+```
+System.err.println("Bonjours");
+
+```
