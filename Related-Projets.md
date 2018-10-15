@@ -6,6 +6,9 @@ Some links of related projects:
 - [Plastic Bank](https://www.plasticbank.org/).
 - [Projects on Thingiverse](https://www.thingiverse.com/search/page:1?q=lyman&sa=&dwh=735a81b1cd5385e)
 
+## Precious Plastic 
+
+https://preciousplastic.com/en/mission.html
 
 
 ## How to make filament for 3D printing
