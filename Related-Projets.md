@@ -112,6 +112,21 @@ Find on the Precious Plastic website a small selection of extrusion machines mad
 
 https://preciousplastic.com/en/videos/build/extrusion.html
 
+## Plastic Bank 
+
+https://www.plasticbank.org/who-we-are/#.W8RYzRMzbq0
+
+Plastic pollution is reaching alarming proportions. Our planet is overwhelmed by plastic debris, the majority of which comes from underdeveloped countries, where disposal or recycling is largely impossible. An organization called Plastic Bank aims to reverse this, while reducing poverty: a positive and original solution. A young American entrepreneur, David KATZ, had the good idea to pay people in developing countries to collect and sort the debris, and to finance the operation by manufacturing plastic balls that could be used by industry, especially for 3D printers, which can, as an additional benefit, make tools necessary in the lives of the collectors themselves. 
+
+Plastic waste thus becomes a "currency of exchange" that allows workers to escape poverty, while contributing to pollution control. To transform practices, it was necessary to change the value and image of plastic: from waste to added value. 
+
+Each collector thus becomes an entrepreneur and can hire family members to multiply the effect. 
+
+The collection of plastic waste creates a social and environmental impact in areas with high levels of poverty and plastic pollution by transforming plastic waste into currency. To do this, it offers a constant rate that is higher than the market rate for plastic waste, thus encouraging its collection. People who collect plastic can exchange it for money, items or services. 
+
+David KRATZ's hope is to create a global citizen movement, like the Fair Trade movement, in order to influence companies' strategic choices. 
+
+Their mission is to stop plastic pollution by bringing together a billion people to monetize waste while improving lives. 
 
 ## How to make filament for 3D printing
 Somme additional info:
