@@ -129,6 +129,31 @@ David KRATZ's hope is to create a global citizen movement, like the Fair Trade m
 
 Their mission is to stop plastic pollution by bringing together a billion people to monetize waste while improving lives. 
 
+## Appropedia
+
+http://www.appropedia.org/Welcome_to_Appropedia
+
+Appropedia is a wiki dedicated to appropriate technologies. It includes articles on sustainable development, poverty reduction and international development. 
+
+http://www.appropedia.org/Waste_plastic_extruder:_literature_review
+
+This article is made in the context of the plastic waste extruder. He supports the Recyclebot project. 
+
+**RecycleBot** 
+
+http://www.appropedia.org/Recyclebot
+
+A RecycleBot is a plastic waste extruder that creates a 3D printer filament from plastic waste and natural polymers. 
+
+This article describes a recycler, a plastic waste extruder capable of producing commercial quality 3D printing filaments. It describes the design, manufacture and operation of a Recyclebot. 
+
+Recyclebot is easy to reproduce thanks to the article that describes all the steps of the project. The success of Recyclebot allows for the recycling of plastic delivered to the home and with added value. This has implications for municipal waste management programs, as home recycling could reduce the costs and greenhouse gas emissions associated with waste collection and transportation and the environmental impact of manufacturing custom plastic parts. 
+
+Recyclebot's primary objective is a fast prototype, fast replication and low cost. Which makes it possible to recycle plastic to protect the environment from plastic pollution. 
+
+This article allows you to visualize the other types of Recyclebots in order to improve your research. 
+
+
 ## How to make filament for 3D printing
 Somme additional info:
 
