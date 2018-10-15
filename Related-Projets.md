@@ -52,6 +52,66 @@ _Find a space_
 
 The first step is to find the right place to create your workspace. We teach you how to do it in a container (because it is easy to reproduce) but it can be made anywhere, whatever suits you.
 
+**Machines**
+
+https://preciousplastic.com/en/workspaces.html
+
+_Modular_
+
+The machines are composed of different components that can be repaired, replaced or customized.
+
+_Open source_
+
+The plans and tutorials of the machines will always be available free of charge online, accessible and usable by all.
+
+_Inclusive_
+
+By using basic materials, tools and universal parts, the machines can be built all over the world.
+
+_Are you building_
+
+Creation of a series of video tutorials that are easy to follow and help you start building the machines.
+
+_Shredder_
+
+Plastic waste is shredded into flakes that will be used in other machines to create new things. Select the output size of these flakes by changing the sieve inside the machine to create different patterns and processes.
+
+_Extrusion machine_
+
+Extrusion is a continuous process where plastic flakes are inserted into the hopper and extruded into a plastic line. These lines can be used to manufacture new raw materials such as 3D printing filaments, granulated plastic, spun around a mold, or used in a creative and original way.
+
+
+_Injection machine_
+
+The plastic flakes are heated and injected into a mold. This is a relatively fast process that is well suited for the repetitive creation of small objects. You can make the molds entirely yourself by using milling cutters or CNC lathes, or simply by welding them together.
+
+
+_Compression machine_
+
+The plastic is heated inside the oven and slowly pressed into a mold with a carjack. Well suited for the manufacture of larger and stronger objects, the furnace itself is also an excellent machine for prototyping and plastic testing.
+
+**Extrusion machine** 
+
+https://preciousplastic.com/en/videos/build/extrusion.html
+
+Fablivinglab's research concerns the extrusion machine, several informations are about Precious Plastic. This information will be used for our project and to have all the knowledge about this project. 
+
+Extrusion is a continuous process where plastic flakes are inserted into the hopper and extruded into a plastic line. The extrusion machine runs continuously, so technically, if you have enough plastic and a well rationalized process, you could recycle 24 hours a day, 7 days a week. With the extrusion machine, you can create filaments, granules or get creative work with molds. This machine is also ideal for educational purposes because the process is very simple and easy to understand. This technique makes it possible to mix plastics of different colours together well and obtain a homogeneous and smooth colour.
+
+_Technical drawings_ 
+
+Find all the technical drawings to build this machine in our download kit. They are divided into different steps and contain all the dimensions you need to build the machine.
+
+_Creations_ 
+
+The extrusion machine has a unique performance, a line of recycled plastic. This is well suited for the manufacture of new filaments for granular or 3D printers. However, you can be creative and find other applications: changing the nozzle for different shapes and sizes, turning it around a mold to make lamps or a handle for a knife.
+
+_Built by the community_
+
+Find on the Precious Plastic website a small selection of extrusion machines made by members of their community according to Precious Plastic drawings. 
+
+https://preciousplastic.com/en/videos/build/extrusion.html
+
 
 ## How to make filament for 3D printing
 Somme additional info:
