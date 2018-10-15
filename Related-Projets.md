@@ -5,6 +5,7 @@ Some links of related projects:
 - [Precious Plastic](https://preciousplastic.com).
 - [Plastic Bank](https://www.plasticbank.org/).
 - [Projects on Thingiverse](https://www.thingiverse.com/search/page:1?q=lyman&sa=&dwh=735a81b1cd5385e)
+- [Appropedia](http://www.appropedia.org/Welcome_to_Appropedia)
 
 ## Precious Plastic 
 
