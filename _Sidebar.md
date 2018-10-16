@@ -11,3 +11,4 @@
 6. [Challenges at LF2L](https://github.com/LF2L/Green-FabLab/wiki/Challengues-for-LF2L)
 7. [Safety](https://github.com/LF2L/Green-FabLab/wiki/Safety)
    1. [Laws and standards](https://github.com/LF2L/Green-FabLab/wiki/Laws-and-standards)
+   2. [Extrusion Safety](https://github.com/LF2L/Green-FabLab/wiki/Extrusion-safety) 
