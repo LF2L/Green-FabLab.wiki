@@ -58,7 +58,7 @@ The exhaust air in local or general ventilation systems must be compensated by f
 ### Standards 
 
 In France, several standards must be respected concerning plastic extrusion. Here is the list of standards: 
-- ISO 15270 will contribute to increasing the recovery and recycling of plastics worldwide
+- ISO 15270 : Will contribute to increasing the recovery and recycling of plastics worldwide
 - ISO/TC 61
 - ISO 19069-1 : 2015  Plastics --> Polypropylene (PP) materials for molding and extrusion 
 - ISO 1874-1:2010 Plastics --> Polyamide (PA) materials for molding and extrusion 
