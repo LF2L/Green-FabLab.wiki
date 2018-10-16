@@ -1,1 +1,1 @@
-# bla bla bla
+Safety is a priority to be able to use the greenhouse machine
