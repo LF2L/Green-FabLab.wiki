@@ -50,6 +50,7 @@ General ventilation consists, thanks to a sufficient supply of fresh air, in dil
 The exhaust air in local or general ventilation systems must be compensated by fresh air supplies in such a way that: 
 - Ensure the efficiency of ventilation systems: inadequate sizing of air intakes leads to an increase in pressure drop, resulting in lower flows and lower efficiency of ventilation systems 
 - Eliminate draughts from the sashes, which cause: 
+
               - A loss of efficiency of local ventilation systems, 
               - A dispersion of pollutants through the workshop, 
               - Thermal discomfort of workers, which may lead to the 
