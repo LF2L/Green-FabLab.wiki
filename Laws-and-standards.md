@@ -51,10 +51,9 @@ The exhaust air in local or general ventilation systems must be compensated by f
 - Ensure the efficiency of ventilation systems: inadequate sizing of air intakes leads to an increase in pressure drop, resulting in lower flows and lower efficiency of ventilation systems 
 - Eliminate draughts from the sashes, which cause: 
 
-              - A loss of efficiency of local ventilation systems, 
-              - A dispersion of pollutants through the workshop, 
-              - Thermal discomfort of workers, which may lead to the 
-                shutdown of ventilation systems. 
+        - A loss of efficiency of local ventilation systems, 
+        - A dispersion of pollutants through the workshop, 
+        - Thermal discomfort of workers, which may lead to the shutdown of ventilation systems. 
 
 ### Standards 
 
