@@ -1,5 +1,5 @@
 | Table of Contents |  |
-| ------------- | |
+| ------------- | --- |
 | [Standards](#standards) | |
 | [Laws](#laws) | |
 | | [Power supply of the machine](#power-supply-of-the-machine) |
