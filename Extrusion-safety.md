@@ -22,7 +22,7 @@ Risk analysis consists in identifying the risks to which employees of an establi
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Risque%201.png" width="40%"><br>
 </p>
 
-_Action_ : Find a system where if you have to work on the winder, the filament is not at foot height to avoid getting your feet caught in the filament. And find a work area with a large space for safe intervention.
+**_Action_** : Find a system where if you have to work on the winder, the filament is not at foot height to avoid getting your feet caught in the filament. And find a work area with a large space for safe intervention.
 
 
 **2. Risk of falling from the feeding system and extruder** 
