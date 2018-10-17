@@ -1,9 +1,13 @@
-| Table of Contents | |
+| Table of Contents |  |
 | ------------- | |
 | [Standards](#standards) | |
 | [Laws](#laws) | |
 | | [Power supply of the machine](#power-supply-of-the-machine) |
 
+| Name     | Character |
+| ---      | ---       |
+| Backtick | `         |
+| Pipe     | \|        |
 
 ### Standards 
 In France, several standards must be respected concerning plastic extrusion. Here is the list of standards: 
