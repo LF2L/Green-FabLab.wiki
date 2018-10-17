@@ -1,4 +1,4 @@
-## [Green FabLab at the Lorraine Fab Living Lab (LF2L)](https://github.com/LF2L/Green-FabLab/wiki)
+## [Green FabLab at LF2L](https://github.com/LF2L/Green-FabLab/wiki)
 
 1. [Feeding](https://github.com/LF2L/Green-FabLab/wiki/Feeding)
    1. [Concept Ideas](https://github.com/LF2L/Green-FabLab/wiki/Concept-Ideas) 
