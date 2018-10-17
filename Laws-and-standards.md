@@ -1,18 +1,8 @@
-| Table of Contents   | 
-| ------------- | 
-| [Standards](#standards) | 
-| [Laws](#laws) | 
-
-|             |          Grouping           ||
-First Header  | Second Header | Third Header |
- ------------ | :-----------: | -----------: |
-Content       |          *Long Cell*        ||
-Content       |   **Cell**    |         Cell |
-
-New section   |     More      |         Data |
-And more      | With an escaped '\|'         ||  
-[Prototype table]
-
+| Table of Contents | |
+| ------------- | |
+| [Standards](#standards) | |
+| [Laws](#laws) | |
+| | [Power supply of the machine](#power-supply-of-the-machine) |
 
 
 ### Standards 
@@ -26,7 +16,7 @@ In France, several standards must be respected concerning plastic extrusion. Her
 ### Laws 
 Thermoplastics deform and are processable under the action of heat. They keep their shape by cooling down. This property allows them to be recycled: the objects are crushed and melted down to make new ones. 
 
-**Power supply of the machine**
+#### Power supply of the machine
 
 This phase is done through a hopper. The loading of the latter is done manually for our system. This phase generates dust or vapour emissions. Solutions of the "suction ring" type can be considered. 
 
