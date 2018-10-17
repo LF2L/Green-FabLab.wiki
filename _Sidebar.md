@@ -2,6 +2,12 @@
 
 1. [Feeding](https://github.com/LF2L/Green-FabLab/wiki/Feeding)
    1. [Concept Ideas](https://github.com/LF2L/Green-FabLab/wiki/Concept-Ideas) 
+   2. [Materials](https://github.com/LF2L/Green-FabLab/wiki/Materials) 
+   3. [Hardware](https://github.com/LF2L/Green-FabLab/wiki/Hardware)
+   4. [Electrical](https://github.com/LF2L/Green-FabLab/wiki/Electrical)
+   5. [Software](https://github.com/LF2L/Green-FabLab/wiki/Software)
+   6. [Validation and Characterization](https://github.com/LF2L/Green-FabLab/wiki/Validation-and-Characterization)
+
 2. [Extrusion process](https://github.com/LF2L/Green-FabLab/wiki/Extrusion)
 3. [Collection](https://github.com/LF2L/Green-FabLab/wiki/Collection)
 4. [Related Projects](https://github.com/LF2L/Green-FabLab/wiki/Related-Projets) 
