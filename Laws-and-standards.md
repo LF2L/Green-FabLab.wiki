@@ -1,10 +1,7 @@
-***
-#### Table of Contents 
-***
-[Laws](#laws)  
-[Standards](#standards)  
-***
-
+| Table of Contents   | 
+| ------------- | 
+| [Laws](#laws) | 
+| [Standards](#standards)    | 
 
 
 ### Laws 
