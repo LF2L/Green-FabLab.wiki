@@ -36,5 +36,4 @@ The schematic figure 1 shows the main technical composants for the extrusion pro
 </p>
 
 
-hola
 ***
