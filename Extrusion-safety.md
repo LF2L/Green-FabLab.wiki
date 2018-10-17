@@ -14,7 +14,8 @@ According to the Ministry: "The a priori assessment of risks is one of the main 
 
 Risk analysis consists in identifying the risks to which employees of an establishment are exposed, with a view to implementing relevant preventive actions covering the technical, human and organisational dimensions. It is the initial step in any preventive approach to occupational health and safety.
 
-1. Risk of falling (filament around the foot) 
+
+**1. Risk of falling (filament around the foot)**
   - Occurrence x Gravity = 3 x 4 = 12 
 
 <p align="center">
@@ -23,7 +24,8 @@ Risk analysis consists in identifying the risks to which employees of an establi
 
 Action : Find a system where if you have to work on the winder, the filament is not at foot height to avoid getting your feet caught in the filament. And find a work area with a large space for safe intervention.
 
-2. Risk of falling from the feeding system and extruder 
+
+**2. Risk of falling from the feeding system and extruder** 
   - Occurrence x Gravity = 3 x 3 = 9      
 
 <p align="center">
@@ -32,7 +34,8 @@ Action : Find a system where if you have to work on the winder, the filament is 
 
 Action : Find a more robust hanging system. Currently, the feeding system is held with string. It is important to find a hanging system to avoid the risk of falling.
 
-3. Risk of burns on the extruder during operation 
+
+**3. Risk of burns on the extruder during operation**
   - Occurrence x Gravity = 3 x 2 = 6
 
 <p align="center">
@@ -41,12 +44,14 @@ Action : Find a more robust hanging system. Currently, the feeding system is hel
 
 Action : Wear protective gloves (Glove against heat) when handling the extruder while it is in operation.
 
-4. Risk of steam/plastic dust
+
+**4. Risk of steam/plastic dust**
   - Occurrence x Gravity = 3 x 2 = 6
 
 Action : Set up a ventilation system and comply with the labour code concerning the ventilation of a workspace (laws and standards tab).
 
-5. Risk of getting an electric shock 
+
+**5. Risk of getting an electric shock** 
   - Occurrence x Gravity = 3 x 4 = 12
 
 <p align="center">
@@ -55,7 +60,8 @@ Action : Set up a ventilation system and comply with the labour code concerning 
 
 Action : Put the wires in a storage box.
 
-6. Posture risk 
+
+**6. Posture risk**
   - Occurrence x Gravity = 2 x 2 = 4
 
 Action : Ergonomically heighten the extruder, feed system and winding machine to avoid incorrect postures.
