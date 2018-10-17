@@ -7,6 +7,7 @@
    4. [Electrical](https://github.com/LF2L/Green-FabLab/wiki/Electrical)
    5. [Software](https://github.com/LF2L/Green-FabLab/wiki/Software)
    6. [Validation and Characterization](https://github.com/LF2L/Green-FabLab/wiki/Validation-and-Characterization)
+   7. [Validation and Characterization](https://github.com/LF2L/Green-FabLab/wiki/Futur-work)
 
 2. [Extrusion process](https://github.com/LF2L/Green-FabLab/wiki/Extrusion)
 3. [Collection](https://github.com/LF2L/Green-FabLab/wiki/Collection)
