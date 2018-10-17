@@ -5,7 +5,7 @@
 2. [Extrusion process](https://github.com/LF2L/Green-FabLab/wiki/Extrusion)
 3. [Collection](https://github.com/LF2L/Green-FabLab/wiki/Collection)
 4. [Related Projects](https://github.com/LF2L/Green-FabLab/wiki/Related-Projets) 
-- [Scientific papers](https://github.com/LF2L/Green-FabLab/wiki/Scientific-Research)
+  - [Scientific papers](https://github.com/LF2L/Green-FabLab/wiki/Scientific-Research)
 5. [Challenges at LF2L](https://github.com/LF2L/Green-FabLab/wiki/Challengues-for-LF2L)
 6. [Safety](https://github.com/LF2L/Green-FabLab/wiki/Safety)
    1. [Laws and standards](https://github.com/LF2L/Green-FabLab/wiki/Laws-and-standards)
