@@ -1,7 +1,7 @@
 ## [Home](https://github.com/LF2L/Green-FabLab/wiki)
 
 1. [Feeding](https://github.com/LF2L/Green-FabLab/wiki/Feeding)
-   1. [Concept Ideas]() 
+   1. [Concept Ideas](https://github.com/LF2L/Green-FabLab/wiki/Concept-Ideas) 
 2. [Extrusion process](https://github.com/LF2L/Green-FabLab/wiki/Extrusion)
 3. [Collection](https://github.com/LF2L/Green-FabLab/wiki/Collection)
 4. **Photos**
