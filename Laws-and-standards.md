@@ -1,5 +1,8 @@
-### Laws 
+##### Table of Contents  
+[Laws](#laws)  
+[Standards](#standards)  
 
+### Laws 
 Thermoplastics deform and are processable under the action of heat. They keep their shape by cooling down. This property allows them to be recycled: the objects are crushed and melted down to make new ones. 
 
 **Power supply of the machine**
