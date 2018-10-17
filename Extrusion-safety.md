@@ -32,7 +32,7 @@ Risk analysis consists in identifying the risks to which employees of an establi
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Risque%202.png" width="40%"><br>
 </p>
 
-Action : Find a more robust hanging system. Currently, the feeding system is held with string. It is important to find a hanging system to avoid the risk of falling.
+**_Action_** : Find a more robust hanging system. Currently, the feeding system is held with string. It is important to find a hanging system to avoid the risk of falling.
 
 
 **3. Risk of burns on the extruder during operation**
@@ -42,13 +42,13 @@ Action : Find a more robust hanging system. Currently, the feeding system is hel
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Risque%203%20.png" width="40%"><br>
 </p>
 
-Action : Wear protective gloves (Glove against heat) when handling the extruder while it is in operation.
+**_Action_** : Wear protective gloves (Glove against heat) when handling the extruder while it is in operation.
 
 
 **4. Risk of steam/plastic dust**
   - Occurrence x Gravity = 3 x 2 = 6
 
-Action : Set up a ventilation system and comply with the labour code concerning the ventilation of a workspace (laws and standards tab).
+**_Action_** : Set up a ventilation system and comply with the labour code concerning the ventilation of a workspace (laws and standards tab).
 
 
 **5. Risk of getting an electric shock** 
@@ -58,10 +58,10 @@ Action : Set up a ventilation system and comply with the labour code concerning 
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Risque%205.png" width="40%"><br>
 </p>
 
-Action : Put the wires in a storage box.
+**_Action_** : Put the wires in a storage box.
 
 
 **6. Posture risk**
   - Occurrence x Gravity = 2 x 2 = 4
 
-Action : Ergonomically heighten the extruder, feed system and winding machine to avoid incorrect postures.
+**_Action_** : Ergonomically heighten the extruder, feed system and winding machine to avoid incorrect postures.
