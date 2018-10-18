@@ -18,20 +18,6 @@
 - Connecting rod
 - Woods 
 
-### Extrusion process 
-- Extruder
-- Extruder support
-- Glove against heat
-- suction, filtration 
-
-### Collection 
-- Winding machine
-- Coil
-- Position guide 
-- Laser with photosensitive cells
-- Adjustment buttons
-- Pre-winding hose
-
 ### Electrical equipment 
 - Arduino Uno 
 - Modul L298N 
