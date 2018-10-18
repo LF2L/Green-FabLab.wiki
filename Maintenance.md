@@ -1,7 +1,7 @@
 | Table of Contents |
 | ------------- |
 | [Entreits](#entreits) |
-| [Changing the filter nozzle/screen](#changing-the-filter-nozzle-screen) |
+| [Changing the filter nozzle/screen](#changing-the-filter-nozzle-/-screen) |
 
 ### Entreits 
 
