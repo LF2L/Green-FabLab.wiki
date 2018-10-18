@@ -76,9 +76,9 @@ The exhaust air in local or general ventilation systems must be compensated by f
 **Aeration** 
 
 
-| Room designation| Minimum fresh air flow per occupant (in cubic meter per hour  |
-| --------------- | ------------------------------------------------------------- |
-| Offices, premises without physical work  | 25  |
-| Catering rooms, sales rooms, meeting rooms  | 30  |
-| Workshops and premises with light physical work  | 45  |
-| Other workshops and premises | 60  |
+| Room designation| Minimum fresh air flow per occupant (in cubic meter per hour  | Link |
+| --------------- | ------------------------------------------------------------- | -----|
+| Offices, premises without physical work  | 25  | http://www.officiel-prevention.com/protections-collectives-organisation-ergonomie/ventilation-aeration-filtrage-et-appareils-de-controle-d_atmosphere/detail_dossier_CHSCT.php?rub=38&ssrub=70&dossid=114 |
+| Catering rooms, sales rooms, meeting rooms  | 30  | http://www.officiel-prevention.com/protections-collectives-organisation-ergonomie/ventilation-aeration-filtrage-et-appareils-de-controle-d_atmosphere/detail_dossier_CHSCT.php?rub=38&ssrub=70&dossid=114 |
+| Workshops and premises with light physical work  | 45  | http://www.officiel-prevention.com/protections-collectives-organisation-ergonomie/ventilation-aeration-filtrage-et-appareils-de-controle-d_atmosphere/detail_dossier_CHSCT.php?rub=38&ssrub=70&dossid=114 |
+| Other workshops and premises | 60  | http://www.officiel-prevention.com/protections-collectives-organisation-ergonomie/ventilation-aeration-filtrage-et-appareils-de-controle-d_atmosphere/detail_dossier_CHSCT.php?rub=38&ssrub=70&dossid=114 |
