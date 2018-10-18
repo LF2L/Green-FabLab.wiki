@@ -1,3 +1,9 @@
+| Table of Contents |
+| ------------- |
+| [Extrusion process](#extrusion-process) |
+| [Maintenance](#maintenance)
+
+
 ### Extrusion process 
 - Extruder
 - Extruder support
