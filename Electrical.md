@@ -1,3 +1,9 @@
+| Table of Contents |
+| ------------- |
+| [Electronical Part](#electronical-part) |
+| [Use of the hopper](#use-of-the-hopper) |
+
+
 ### Electronical Part
 The electronical part is based on :  [https://www.arduino.cc/](https://www.arduino.cc/)
 
