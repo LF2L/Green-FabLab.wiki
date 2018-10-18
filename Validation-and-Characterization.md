@@ -1,7 +1,7 @@
 | Table of Contents |
 | ------------- |
 | [Protocol : Installation and connection of the hopper](#protocol-:-installation-and-connection-of-the-hopper) |
-| [Setting the "Angle" and "Time" parameters of opening](#setting-the-"angle"-and-"time"-parameters-of-opening) |
+| [Setting the "Angle" and "Time" parameters of opening](#setting-the-angle-and-time-parameters-of-opening) |
 | [Modification of the material feed funnel](#modification-of-the-material-feed-funnel) |
 | [System operating principle](#system-operating-principle) |
 
