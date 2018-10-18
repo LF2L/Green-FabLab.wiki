@@ -76,8 +76,8 @@ The exhaust air in local or general ventilation systems must be compensated by f
 **Aeration** 
 
 | Room designation || Minimum fresh air flow per occupant (in cubic meter per hour |
-| ------------- |
-| [Standards] |
-| [Laws] |
-| [Indicators] |
+| ------------- || --------------------------------------------------------------- |
+| [Standards] || [Standards] |
+| [Laws] || [Standards] |
+| [Indicators] || [Standards] |
 
