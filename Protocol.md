@@ -1,4 +1,9 @@
-## Tips for using the Xcalibur extruder 
+| Table of Contents |
+| ------------- |
+| [Tips for using the Xcalibur extruder](#tips-for-using-the-xcalibur-extruder) |
+| [Protocol Extrusion process](#protocol-extrusion-process) |
+
+### Tips for using the Xcalibur extruder 
 
 Materials to have during use: 
 - Cutting pliers for cutting the filament 
@@ -8,7 +13,7 @@ Materials to have during use:
 
 During the first extrusion, after the machine has started, allow the filament to flow until the speed, thickness and quality of the yarn are acceptable for winding. 
 
-## Protocol Extrusion process 
+### Protocol Extrusion process 
 
 1. Switch on the extruder, click on Start and wait until you reach the main menu. 
 
