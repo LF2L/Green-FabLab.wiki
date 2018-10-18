@@ -1,3 +1,9 @@
+| Table of Contents |
+| ------------- |
+| [Extrusion](#extrusion) |
+| [Risk analysis](#risk analysis) |
+
+
 ### Extrusion 
 
 The main pollutant emissions occur at loading, die exit and sleeve vents. 
