@@ -1,8 +1,8 @@
 | Table of Contents |
 | ------------- |
 | [Extrusion](#extrusion) |
-| [Risk analysis](#risk-analysis) |
-
+| [Regulation risk analysis](#regulation-risk-analysis) |
+| [System risk analysis](#system-risk-analysis) |
 
 ### Extrusion 
 
@@ -12,7 +12,7 @@ The main pollutant emissions occur at loading, die exit and sleeve vents.
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/extrudeuse%20sch%C3%A9ma%20vis.jpg" width="90%"><br>
 </p>
 
-### Risk analysis 
+### Regulation risk analysis
 
 In France, risk analysis is part of the employer's obligation to "ensure the safety and health of workers in all aspects related to work" (Council Framework Directive 89/391/EEC of 12 June 1989).
 
@@ -20,6 +20,7 @@ According to the Ministry: "The a priori assessment of risks is one of the main 
 
 Risk analysis consists in identifying the risks to which employees of an establishment are exposed, with a view to implementing relevant preventive actions covering the technical, human and organisational dimensions. It is the initial step in any preventive approach to occupational health and safety.
 
+### System risk analysis 
 
 **1. Risk of falling (filament around the foot)**
   - Occurrence x Gravity = 3 x 4 = 12 
