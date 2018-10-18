@@ -4,7 +4,7 @@
 | [Precious Plastic](#precious-plastic) |
 | [Plastic Bank](#plastic-bank) |
 | [Appropedia](#appropedia) |
-| [How to make filament for 3D printing](#how-to-make-filament-for-printing) |
+| [How to make filament for 3D printing](#how-to-make-filament-for-3d-printing) |
 
 
 ### Related projects 
