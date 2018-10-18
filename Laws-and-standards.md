@@ -2,7 +2,7 @@
 | ------------- |
 | [Standards](#standards) |
 | [Laws](#laws) |
-| [Indicators](#Indicators) |
+| [Indicators](#indicators) |
 
 
 
