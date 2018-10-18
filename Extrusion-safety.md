@@ -3,6 +3,7 @@
 | [Extrusion](#extrusion) |
 | [Regulation risk analysis](#regulation-risk-analysis) |
 | [System risk analysis](#system-risk-analysis) |
+| [Risk analysis methodology](#risk-analysis-methodology) |
 
 ### Extrusion 
 
@@ -19,6 +20,8 @@ In France, risk analysis is part of the employer's obligation to "ensure the saf
 According to the Ministry: "The a priori assessment of risks is one of the main levers for progress in the company's approach to preventing occupational risks. It is an essential means of safeguarding the health and safety of workers, in the form of an upstream diagnosis - systematic and exhaustive - of the risk factors to which they may be exposed".
 
 Risk analysis consists in identifying the risks to which employees of an establishment are exposed, with a view to implementing relevant preventive actions covering the technical, human and organisational dimensions. It is the initial step in any preventive approach to occupational health and safety.
+
+### Risk analysis methodology 
 
 ### System risk analysis 
 
