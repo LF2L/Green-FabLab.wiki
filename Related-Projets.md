@@ -1,4 +1,13 @@
-## Related projects 
+| Table of Contents |
+| ------------- |
+| [Related projects](#related-projects) |
+| [Precious Plastic](#precious-plastic) |
+| [Plastic Bank](#plastic-bank) |
+| [Appropedia](#appropedia) |
+| [How to make filament for 3D printing](#how-to-make-filament-for-3D-printing) |
+
+
+### Related projects 
 There initiaves throughout the internet world that have the same goal to use recycle waste for polymer. 
 Some links of related projects:
 
@@ -7,7 +16,7 @@ Some links of related projects:
 - [Projects on Thingiverse](https://www.thingiverse.com/search/page:1?q=lyman&sa=&dwh=735a81b1cd5385e)
 - [Appropedia](http://www.appropedia.org/Welcome_to_Appropedia)
 
-## Precious Plastic 
+### Precious Plastic 
 
 https://preciousplastic.com/en/mission.html
 
@@ -113,7 +122,7 @@ Find on the Precious Plastic website a small selection of extrusion machines mad
 
 https://preciousplastic.com/en/videos/build/extrusion.html
 
-## Plastic Bank 
+### Plastic Bank 
 
 https://www.plasticbank.org/who-we-are/#.W8RYzRMzbq0
 
@@ -129,7 +138,7 @@ David KRATZ's hope is to create a global citizen movement, like the Fair Trade m
 
 Their mission is to stop plastic pollution by bringing together a billion people to monetize waste while improving lives. 
 
-## Appropedia
+### Appropedia
 
 http://www.appropedia.org/Welcome_to_Appropedia
 
@@ -154,7 +163,7 @@ Recyclebot's primary objective is a fast prototype, fast replication and low cos
 This article allows you to visualize the other types of Recyclebots in order to improve your research. 
 
 
-## How to make filament for 3D printing
+### How to make filament for 3D printing
 Somme additional info:
 
 [![Video](https://img.youtube.com/vi/OEkksADFjP8/0.jpg)](https://www.youtube.com/watch?v=OEkksADFjP8)
