@@ -1,3 +1,8 @@
+| Table of Contents |
+| ------------- |
+| [Collection](#collection) |
+| [Maintenance](#maintenance)
+
 ### Collection 
 - Winding machine
 - Coil
