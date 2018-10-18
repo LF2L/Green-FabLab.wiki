@@ -5,3 +5,9 @@
 - Laser with photosensitive cells
 - Adjustment buttons
 - Pre-winding hose
+
+### Maintenance 
+- Wire brush 
+- Torch torch
+- Glove
+- Allen Key 
