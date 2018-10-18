@@ -75,13 +75,4 @@ The exhaust air in local or general ventilation systems must be compensated by f
 
 **Aeration** 
 
-Designations of premises                                           Débit minimal d'air neuf par occupant (en mètres cubes 
-                                                                                      par heures)
-
-Offices, premises without physical work                             25
-
-Catering rooms, sales rooms, meeting rooms                          30
-
-Workshop and premises with light physical work                      45
-
-Other workshops and premises                                        60
+Board[room designation, minimum fresh air flow per occupant (in cubic metres per hour)]
