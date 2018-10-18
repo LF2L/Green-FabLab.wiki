@@ -1,7 +1,7 @@
 | Table of Contents |
 | ------------- |
 | [Extrusion](#extrusion) |
-| [Risk analysis](#risk analysis) |
+| [Risk analysis](#risk) |
 
 
 ### Extrusion 
