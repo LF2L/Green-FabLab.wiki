@@ -78,6 +78,7 @@ The exhaust air in local or general ventilation systems must be compensated by f
 
 | Room designation| Minimum fresh air flow per occupant (in cubic meter per hour  |
 | --------------- | ------------------------------------------------------------- |
-| Offices, premises without physical work  | Offices, premises without physical work  |
-| Content Cell  | Content Cell  |
-
+| Offices, premises without physical work  | 25  |
+| Catering rooms, sales rooms, meeting rooms  | 30  |
+| Workshops and premises with light physical work  | 45  |
+| Other workshops and premises | 60  |
