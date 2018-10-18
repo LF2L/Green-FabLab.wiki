@@ -1,4 +1,9 @@
-## Entreits 
+| Table of Contents |
+| ------------- |
+| [Entreits](#entreits) |
+| [Changing the filter nozzle/screen](#changing-the-filter-nozzle-screen) |
+
+### Entreits 
 
 _Change from ABS to ABS :_ 
 1.	Allow the ABS to run until the material tank is completely empty 
@@ -28,7 +33,7 @@ _Change from PLA to ABS :_
 Generalization : 
 When switching from an extrusion requiring a higher temperature, it is not necessary to do a complete cleaning. On the other hand, when you want to switch from a high temperature extrusion to a lower temperature, you have to do a cleaning. 
 
-## Changing the filter nozzle/screen 
+### Changing the filter nozzle/screen 
 
 <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/changement%20de%20la%20buse.PNG" width="90%"><br>
 </p>
