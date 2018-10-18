@@ -2,6 +2,7 @@
 | ------------- |
 | [Standards](#standards) |
 | [Laws](#laws) |
+| [Indicators](#Indicators) |
 
 
 
@@ -70,4 +71,4 @@ The exhaust air in local or general ventilation systems must be compensated by f
         - A dispersion of pollutants through the workshop, 
         - Thermal discomfort of workers, which may lead to the shutdown of ventilation systems. 
 
-
+### Indicators
