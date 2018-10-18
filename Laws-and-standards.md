@@ -72,3 +72,13 @@ The exhaust air in local or general ventilation systems must be compensated by f
         - Thermal discomfort of workers, which may lead to the shutdown of ventilation systems. 
 
 ### Indicators
+
+**Aeration** 
+
+Designations of premises                                           Débit minimal d'air neuf par occupant (en mètres cubes 
+                                                                                      par heures)
+
+Offices, premises without physical work                             25
+Catering rooms, sales rooms, meeting rooms                          30
+Workshop and premises with light physical work                      45
+Other workshops and premises                                        60
