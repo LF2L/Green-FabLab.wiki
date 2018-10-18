@@ -79,6 +79,9 @@ Designations of premises                                           Débit minima
                                                                                       par heures)
 
 Offices, premises without physical work                             25
+
 Catering rooms, sales rooms, meeting rooms                          30
+
 Workshop and premises with light physical work                      45
+
 Other workshops and premises                                        60
