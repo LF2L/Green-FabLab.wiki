@@ -1,8 +1,6 @@
 | Table of Contents |
 | ------------- |
 | [Feeding](#feeding) |
-| [Extrusion process](#extrusion-process)
-| [Collection](#collection)
 | [Electrical Equipement](#electrical-equipment)
 | [Maintenance](#maintenance)
 
