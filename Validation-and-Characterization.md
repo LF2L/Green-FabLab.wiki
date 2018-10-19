@@ -253,3 +253,110 @@ Protective clothing :
 #### **5.3.	Environment**
 
 Not applicable
+
+
+
+
+## **Protocol : How to use the Lasercut TITAN**
+
+### **1.	OBJECT**
+Operations to do to use correctly the laser cut TITAN
+
+### **2.	APPLICATION DOMAIN** 
+This procedure applies to the staff of fablivinglab and its collaborators
+
+### **3.	REFERENCES (Document (s) related to the procedure)**
+This procedure is related to the protcol : How to use lasercut software
+
+### **4.	ABBREVIATION AND DEFINITIONS** 
+/
+
+### **5.	DESCRIPTION OF THE OPERATING MODE**
+
+#### **5.1	Description and opeating principle :** 
+Today, the use of modeling software is becoming more widespread. It begins to take an important part in the companies especially within the department of studies department. Moreover 3D printing is expanding too. But before print your creation it’s better to make your creation with wood for exemple to check for any problem before printing the final version. The following problem then appears: How to use the laser cutters in Fabliving to built your piece. This operating mode allow you to use the laser cut TITAN properly
+
+               Laser cut TITAN                                            Workplace to use the laser cut TITAN
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%201%20mo.jpg%" width="90%"><br>
+</p>
+
+So to start TITAN turn the key:
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%202%20mo.jpg%" width="40%"><br>
+</p>
+
+Now you have to set up the position X and Y. To do this push the button escape to delete the highlighted on the word laser. You should get this : 
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%203%20mo.jpg%" width="90%"><br>
+</p>
+
+Now you can put the chopping piece on the grids. And you set up your X and Y with the buttons :
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%204%20mo.jpg%" width="90%"><br>
+</p>
+
+Once you finish to set up your X and Y, you must set up your Z, so push the button Z to start the calibration :
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%205%20mo.jpg%" width="40%"><br>
+</p>
+
+Put the support on the laser and adjust the level ( see next picture ). When the support touch the chopping piece, push again the button Z and the calibration is finished.
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%206%20mo.jpg%" width="40%"><br>
+</p>
+
+After the calibration you should get this :
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%207%20mo.jpg%" width="40%"><br>
+</p>
+
+Now you can send the document to the lasercut TITAN ( see OM 01 FAB 03 ).
+When the document is on TITAN, you must make a test before start. So push the button “Test” :
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%208%20mo.jpg%" width="40%"><br>
+</p>
+
+You check if there is no problem. If it’ ok close the protective cover :
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%209%20mo.jpg%" width="40%"><br>
+</p>
+
+Now start the aspiration. The button power is on the back and the button start in front:
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%2010%20mo.jpg%" width="40%"><br>
+</p>
+
+You wait X=W ( measure = setpoint ) :
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%2011%20mo.jpg%" width="90%"><br>
+</p>
+
+And now you can start ( push the button start ) :
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%2012%20mo.jpg%" width="40%"><br>
+</p>
+
+At the end of the cut, wait 30 seconds before take your piece to let the time to aspiration to evacuate smoke. And then turn off the aspiration, and turn off the laser cut TITAN with the key.
+
+#### **5.2.	Safety**
+
+Protective clothing :  
+		No protection required
+		
+		
+#### **5.3.	Environment**
+
+Not applicable
+
