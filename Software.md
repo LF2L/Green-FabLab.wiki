@@ -31,7 +31,8 @@ card initialization function
 void setup()
 
 {
-    // Initialization contentwe write the code inside
+   
+ // Initialization content we write the code inside
 
 }
 
