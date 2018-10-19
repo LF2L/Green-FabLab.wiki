@@ -61,7 +61,7 @@ The right button adjusts the angle from 0 to 150° and the left button adjusts t
 
 
 
-### Protocol : How to use Lasercut software
+## **Protocol : How to use Lasercut software**
 
 1.	OBJECT
 Operations to do to use properly the software lasercut.
