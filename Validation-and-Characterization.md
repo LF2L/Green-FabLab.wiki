@@ -58,3 +58,146 @@ The right button adjusts the angle from 0 to 150° and the left button adjusts t
 
 **Note :** The settings of these buttons can be made continuously even after the system has started.
 
+
+
+
+### Protocol : How to use Lasercut software
+
+1.	OBJECT
+Operations to do to use properly the software lasercut.
+
+2.	APPLICATION DOMAIN 
+This procedure applies to the staff of fablivinglab and its collaborators
+
+3.	REFERENCES (Document (s) related to the procedure)
+This procedure is related to the protcol : Using lasercut TITAN
+
+4.	ABBREVIATION AND DEFINITIONS 
+/
+
+5.	DESCRIPTION OF THE OPERATING MODE
+
+5.1	Description and opeating principle : 
+Today, the use of modeling software is becoming more widespread. It begins to take an important part in the companies especially within the department of studies department. Moreover 3D printing is expanding too. But before print your creation it’s better to make your creation with wood for exemple to check for any problem before printing the final version. The following problem then appears: How to use the laser cutters in Fabliving to built your piece. This operating mode allow you to use the software lasercut properly.
+
+So the first step it’s to download your piece that you made on Onshape :
+ 
+Image
+
+Save your document in DXF format.
+
+Image
+
+Once you saved your document. Open the software lasercut
+
+Image
+
+This is the software interface :
+
+Image
+
+Now you must import your document previously saved. So go on “Fichier” and “Import”
+
+Image
+
+And you choice your document: 
+
+Image
+
+You get your piece
+
+Image
+
+This step is optional but you can check the dimensions of your piece by clicking on scale options: 
+
+Image
+
+Then you must check the data, go on “ Outils” and “ Vérifier les données”
+
+Image
+
+You must check “Vérifier chevauche”
+
+Image
+
+And you have to found 0 mistakes, if not make the next steps “ Ligne seule” and try again 
+
+Image
+
+Once you made the last step, you can see few arrows on the black line :
+
+Image
+
+That means the laser will make one cut for one segment. To avoid this make an “Ctrl” + “a” to select the whole piece :
+
+Image
+
+Once you select your piece go on “Outils” and “ligne seule”:
+
+Image
+
+This window appears : Say ok
+
+Image
+
+Now you can see only arrow that means one cut : 
+
+Image
+
+If you found mistakes in last steps, check again it should be ok now.
+
+
+Tip : If you want to cut two similar piece you can copy your piece. You can copy as many times as you want, but don’t forget space between each copy.
+
+Image
+
+The next step is to adjust the cutting parameters. Double click on the right top to open the cutting parameters. 
+
+Image
+
+Then you can adjust the cutting parameters according to the recommendations. Then you have to save under your document. Go on “Fichier” and “Sauvegarder sous” 
+
+Image
+
+Choice a good name for your document and save 
+
+Image
+
+Now you have to calibrate the lasercut TITAN.
+See the operating mode : Using lasercut TITAN
+
+After calibrate TITAN, come back to the software laser cut, go to the "Laser" tab. Select “Selection relative”  and choice the area of the starting point according to TITAN ( you have to see the laser position compared to the chopping piece ) 
+
+Image
+
+Now you can go on “Demarrer” 
+
+Image
+
+This new window appears :
+
+Image
+
+Delete the last document in the laser cut TITAN, click on “Effacer tout”: 
+
+Image
+
+And click on “Envoie travail en cours” to send your new document
+
+Image
+
+Wait few seconds and as you can see in the next screenshot your document is on TITAN laser cut :
+
+Image
+
+Now you go on TITAN laser cut and start to cut. ( See operating mode Using laser cut TITAN ).
+
+5.2.	Safety
+
+Protective clothing :  
+		No protection required
+		
+		
+5.3.	Environment
+
+Not applicable
