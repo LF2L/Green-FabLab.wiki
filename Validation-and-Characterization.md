@@ -88,109 +88,159 @@ So the first step it’s to download your piece that you made on Onshape :
 
 Save your document in DXF format.
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%202%20mo.jpg" width="90%"><br>
+</p>
 
 Once you saved your document. Open the software lasercut
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%203%20mo.jpg" width="90%"><br>
+</p>
 
 This is the software interface :
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%204%20mo.jpg" width="90%"><br>
+</p>
 
 Now you must import your document previously saved. So go on “Fichier” and “Import”
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%205%20mo.jpg" width="90%"><br>
+</p>
 
 And you choice your document: 
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 You get your piece
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p> 
 
 This step is optional but you can check the dimensions of your piece by clicking on scale options: 
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 Then you must check the data, go on “ Outils” and “ Vérifier les données”
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 You must check “Vérifier chevauche”
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 And you have to found 0 mistakes, if not make the next steps “ Ligne seule” and try again 
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 Once you made the last step, you can see few arrows on the black line :
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 That means the laser will make one cut for one segment. To avoid this make an “Ctrl” + “a” to select the whole piece :
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 Once you select your piece go on “Outils” and “ligne seule”:
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 This window appears : Say ok
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 Now you can see only arrow that means one cut : 
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 If you found mistakes in last steps, check again it should be ok now.
 
 
 Tip : If you want to cut two similar piece you can copy your piece. You can copy as many times as you want, but don’t forget space between each copy.
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 The next step is to adjust the cutting parameters. Double click on the right top to open the cutting parameters. 
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 Then you can adjust the cutting parameters according to the recommendations. Then you have to save under your document. Go on “Fichier” and “Sauvegarder sous” 
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 Choice a good name for your document and save 
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 Now you have to calibrate the lasercut TITAN.
 See the operating mode : Using lasercut TITAN
 
 After calibrate TITAN, come back to the software laser cut, go to the "Laser" tab. Select “Selection relative”  and choice the area of the starting point according to TITAN ( you have to see the laser position compared to the chopping piece ) 
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 Now you can go on “Demarrer” 
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 This new window appears :
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
+</p>
 
 Delete the last document in the laser cut TITAN, click on “Effacer tout”: 
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image.png" width="90%"><br>
+</p>
 
 And click on “Envoie travail en cours” to send your new document
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image.png" width="90%"><br>
+</p>
 
 Wait few seconds and as you can see in the next screenshot your document is on TITAN laser cut :
 
-Image
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image.png" width="90%"><br>
+</p> Image
 
 Now you go on TITAN laser cut and start to cut. ( See operating mode Using laser cut TITAN ).
 
