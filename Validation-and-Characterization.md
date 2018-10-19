@@ -284,7 +284,7 @@ Today, the use of modeling software is becoming more widespread. It begins to ta
 So to start TITAN turn the key:
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%202%20mo.jpg%" width="40%"><br>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%202%20mo.jpg" width="40%"><br>
 </p>
 
 Now you have to set up the position X and Y. To do this push the button escape to delete the highlighted on the word laser. You should get this : 
@@ -317,7 +317,7 @@ After the calibration you should get this :
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%207%20mo.jpg%" width="40%"><br>
 </p>
 
-Now you can send the document to the lasercut TITAN ( see OM 01 FAB 03 ).
+Now you can send the document to the lasercut TITAN ( see operating mode how to use lasercut software ).
 When the document is on TITAN, you must make a test before start. So push the button “Test” :
 
 <p align="center">
