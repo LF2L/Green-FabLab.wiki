@@ -182,7 +182,7 @@ If you found mistakes in last steps, check again it should be ok now.
 Tip : If you want to cut two similar piece you can copy your piece. You can copy as many times as you want, but don’t forget space between each copy.
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%2017%20mo.jpg" width="90%"><br>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%2027%20mo.jpg" width="90%"><br>
 </p>
 
 The next step is to adjust the cutting parameters. Double click on the right top to open the cutting parameters. 
