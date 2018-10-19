@@ -85,6 +85,8 @@ The exhaust air in local or general ventilation systems must be compensated by f
 
 **Chemical risk prevention**
 
+Link :  http://www.officiel-prevention.com/protections-collectives-organisation-ergonomie/risque-chimique/detail_dossier_CHSCT.php?rub=38&ssrub=69&dossid=484
+
 The Exposure Limit Value (VLE) is the maximum concentration to which a worker can be exposed for up to 15 minutes without psychological alterations: this criterion is intended to avoid immediate effects on the body. 
 The value is for 15 minutes the maximum concentration is 200 mg.m-3.
 
