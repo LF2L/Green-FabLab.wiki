@@ -73,6 +73,9 @@ The exhaust air in local or general ventilation systems must be compensated by f
 
 ### Indicators
 
+Link : http://www.inrs.fr/
+On the INRS website, all the laws are listed and explanations for each item are available. 
+
 **Aeration** 
 
 
@@ -91,3 +94,11 @@ The Exposure Limit Value (VLE) is the maximum concentration to which a worker ca
 The value is for 15 minutes the maximum concentration is 200 mg.m-3.
 
 The Mean Exposure Limit Value (MEL) is the exposure limit for a worker for a regular exposure of 8 hours per day and 40 hours per week: this criterion is intended to avoid long-term effects on the body. For a duration of 8 hours the exposure limit is 100mg.m-3.
+
+**Ventilation** 
+
+Link : http://www.master-prnt.com/qse_dd/pdf/2016/aeration_ventilation_des_locaux.pdf
+
+Air exchange provided by openings opening directly onto the outside is authorised when the opening control system is accessible to the occupants and when the volume per occupant is equal to or greater than the following values:
+- 15 m3 for offices and premises where light physical work is performed
+- 24m3 for other premises
