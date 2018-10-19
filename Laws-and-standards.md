@@ -82,3 +82,10 @@ The exhaust air in local or general ventilation systems must be compensated by f
 | Catering rooms, sales rooms, meeting rooms  | 30  | http://www.officiel-prevention.com/protections-collectives-organisation-ergonomie/ventilation-aeration-filtrage-et-appareils-de-controle-d_atmosphere/detail_dossier_CHSCT.php?rub=38&ssrub=70&dossid=114 |
 | Workshops and premises with light physical work  | 45  | http://www.officiel-prevention.com/protections-collectives-organisation-ergonomie/ventilation-aeration-filtrage-et-appareils-de-controle-d_atmosphere/detail_dossier_CHSCT.php?rub=38&ssrub=70&dossid=114 |
 | Other workshops and premises | 60  | http://www.officiel-prevention.com/protections-collectives-organisation-ergonomie/ventilation-aeration-filtrage-et-appareils-de-controle-d_atmosphere/detail_dossier_CHSCT.php?rub=38&ssrub=70&dossid=114 |
+
+**Chemical risk prevention**
+
+The Exposure Limit Value (VLE) is the maximum concentration to which a worker can be exposed for up to 15 minutes without psychological alterations: this criterion is intended to avoid immediate effects on the body. 
+The value is for 15 minutes the maximum concentration is 200 mg.m-3.
+
+The Mean Exposure Limit Value (MEL) is the exposure limit for a worker for a regular exposure of 8 hours per day and 40 hours per week: this criterion is intended to avoid long-term effects on the body. For a duration of 8 hours the exposure limit is 100mg.m-3.
