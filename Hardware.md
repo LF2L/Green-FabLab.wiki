@@ -3,7 +3,7 @@
 | [CAO Model](#cao-model) |
 | [3D Printed Components](#3d-printed-components) |
 | [Laser cut Components](#laser-cut-components) |
-| [Prototype 1 Modification of the materiel feed funnel](#protoype-1-modification-of-the-material-feed-funnel) |
+| [Prototype1 Modification of the materiel feed funnel](#protoype1-modification-of-the-material-feed-funnel) |
 
 
 ### CAO Model 
@@ -14,7 +14,7 @@
 ### Laser cut Components 
 
 
-### Protoype 1  Modification of the material feed funnel 
+### Protoype1  Modification of the material feed funnel 
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Xcalibur.PNG" width="90%"><br>
