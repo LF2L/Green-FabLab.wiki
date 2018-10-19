@@ -24,6 +24,29 @@ Risk analysis consists in identifying the risks to which employees of an establi
 
 ### Risk analysis methodology 
 
+To do a risk analysis, it is important to take 10 minutes to observe the work environment being evaluated. 
+
+1.	Identify risks 
+It is a quantitative approach. The principle is very simple. This is to list all possible risks without regard to severity or probability.
+
+2.	Evaluate the occurrence 
+Although lightning strikes the earth 8.6 million times a day, there is little "chance" that it will choose my head as its electrical pole.
+Not all risks have the same probability of occurrence. Similarly, risks are classified according to a subjective 5-level scale.
+
+3.	Assess the severity 
+For each risk identified, an attempt is made to weigh the potential damage caused. A scale of 1 to 5 is accurate enough to meet our needs. 
+
+4.	Identify critical points 
+The focus is on risks above 9. What aspects of the project are likely to be impacted by the effects of the risk if it occurs, and when is the disaster likely to occur?
+
+5.	Preventing 
+It is now time to identify the means of action: how, with whom, with what and how much? These are the questions that need to be answered if it is possible to prevent the listed risks.
+- Prepare action plans if necessary
+Always the same questions: how, with whom, with what and how much?
+- Get rid of it
+
+It is not always possible to find a parry. For these cases, the best solution is still to change the plan to avoid falling under the control of risk. It will then be necessary to test another scenario.
+
 ### System risk analysis 
 
 **1. Risk of falling (filament around the foot)**
