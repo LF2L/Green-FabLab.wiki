@@ -1,6 +1,6 @@
 | Table of Contents |
 | ------------- |
-| [Protocol : Installation and connection of the hopper](#protocol-:-installation-and-connection-of-the-hopper) |
+| [Protocol : Installation and connection of the hopper](#Validation-and-Characterization#protocol--installation-and-connection-of-the-hopper) |
 | [Setting the "Angle" and "Time" parameters of opening](#setting-the-angle-and-time-parameters-of-opening) |
 | [Protocol : How to use Lasercut software](#protocol-:-how-to-use-lasercut-software) |
 | [Protocol : How to use the Lasercut TITAN](#protocol-:-how-to-use-the-lasercut-titan) |
