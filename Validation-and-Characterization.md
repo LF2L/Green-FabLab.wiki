@@ -401,47 +401,80 @@ Include all parts and subassembly:
 Now you have to flatten the structure so that there is no file in the ZIP file
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%204.jpg" width="90%"><br>
+</p>
+
+Then browse and save. Once the previous steps finish. Open Onshape, then go to “Create” and select “Import Files”:
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%205.jpg" width="90%"><br>
+</p>
+
+Choose the folder previously saved :
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%206.jpg" width="90%"><br>
+</p>
+
+Then Onshape ask you if it’s the good file, you say “Ok”
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%207.jpg" width="90%"><br>
+</p>
+
+You allow import of parts with faults :
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%208.jpg" width="90%"><br>
+</p>
+
+You wait few seconds, to let the time to Onshape to saving the file:
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%209.jpg" width="90%"><br>
+</p>
+
+Then you can open the document on Onshape
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%2010.jpg" width="90%"><br>
+</p>
+
+Document open:
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%2011.jpg" width="90%"><br>
+</p>
+
+Once the document is open, you can close it. The icon is updated:
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%2012.jpg" width="90%"><br>
+</p>
+
+The transfer is completed
+Warning sometimes when you open the document in Onshape, an error similar may occur:
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%2013.jpg" width="90%"><br>
+</p>
+
+To counter this problem, in solidworks you must register as parasolid (.x_t)
+See the 2 next steps:
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%2014.jpg" width="90%"><br>
 </p>
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%2015.jpg" width="90%"><br>
 </p>
 
-<p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
-</p>
+Once the next steps completed, go on Onshape and open the document
+The problem should be solve:
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
-</p>
-
-<p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
-</p>
-
-<p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
-</p>
-
-<p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
-</p>
-
-<p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
-</p>
-
-<p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
-</p>
-
-<p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
-</p>
-
-<p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%2016.jpg" width="90%"><br>
 </p>
 
 #### **5.2.	Safety**
