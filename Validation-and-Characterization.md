@@ -2,7 +2,8 @@
 | ------------- |
 | [Protocol : Installation and connection of the hopper](#protocol-installation-and-connection-of-the-hopper) |
 | [Setting the "Angle" and "Time" parameters of opening](#setting-the-angle-and-time-parameters-of-opening) |
-
+| [Protocol : How to use Lasercut software](#protocol-how-to-use-lasercut-software) |
+| [Protocol : How to use the Lasercut TITAN](#protocol-how-to-use-the-lasercut-titan) |
 
 
 ### Protocol : Installation and connection of the hopper
@@ -61,7 +62,7 @@ The right button adjusts the angle from 0 to 150° and the left button adjusts t
 
 
 
-## **Protocol : How to use Lasercut software**
+### **Protocol : How to use Lasercut software**
 
 ### **1.	OBJECT**
 Operations to do to use properly the software lasercut.
@@ -257,7 +258,7 @@ Not applicable
 
 
 
-## **Protocol : How to use the Lasercut TITAN**
+### **Protocol : How to use the Lasercut TITAN**
 
 ### **1.	OBJECT**
 Operations to do to use correctly the laser cut TITAN
@@ -361,7 +362,7 @@ Protective clothing :
 Not applicable
 
 
-## **Protocol : How to use the Lasercut TITAN**
+### **Protocol : How to use the Lasercut TITAN**
 
 ### **1.	OBJECT**
 Operations to do to use correctly the laser cut TITAN
