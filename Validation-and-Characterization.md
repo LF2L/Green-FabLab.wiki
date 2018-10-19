@@ -66,18 +66,18 @@ The right button adjusts the angle from 0 to 150° and the left button adjusts t
 ### **1.	OBJECT**
 Operations to do to use properly the software lasercut.
 
-2.	APPLICATION DOMAIN 
+### **2.	APPLICATION DOMAIN** 
 This procedure applies to the staff of fablivinglab and its collaborators
 
-3.	REFERENCES (Document (s) related to the procedure)
+### **3.	REFERENCES (Document (s) related to the procedure)**
 This procedure is related to the protcol : Using lasercut TITAN
 
-4.	ABBREVIATION AND DEFINITIONS 
+### **4.	ABBREVIATION AND DEFINITIONS** 
 /
 
-5.	DESCRIPTION OF THE OPERATING MODE
+### **5.	DESCRIPTION OF THE OPERATING MODE**
 
-5.1	Description and opeating principle : 
+#### **5.1	Description and opeating principle :** 
 Today, the use of modeling software is becoming more widespread. It begins to take an important part in the companies especially within the department of studies department. Moreover 3D printing is expanding too. But before print your creation it’s better to make your creation with wood for exemple to check for any problem before printing the final version. The following problem then appears: How to use the laser cutters in Fabliving to built your piece. This operating mode allow you to use the software lasercut properly.
 
 So the first step it’s to download your piece that you made on Onshape :
@@ -192,12 +192,12 @@ Image
 
 Now you go on TITAN laser cut and start to cut. ( See operating mode Using laser cut TITAN ).
 
-5.2.	Safety
+#### **5.2.	Safety**
 
 Protective clothing :  
 		No protection required
 		
 		
-5.3.	Environment
+#### **5.3.	Environment**
 
 Not applicable
