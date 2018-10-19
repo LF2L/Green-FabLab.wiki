@@ -362,10 +362,10 @@ Protective clothing :
 Not applicable
 
 
-### **Protocol : How to use the Lasercut TITAN**
+### **Protocol : TRANSFER OF SOLIDWORKS PIECE TO ONSHAPE**
 
 ### **1.	OBJECT**
-Operations to do to use correctly the laser cut TITAN
+Operations to transfer a solidworks piece on onshape
 
 ### **2.	APPLICATION DOMAIN** 
 This procedure applies to the staff of fablivinglab and its collaborators
