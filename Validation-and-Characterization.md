@@ -4,7 +4,7 @@
 | [Setting the "Angle" and "Time" parameters of opening](#setting-the-angle-and-time-parameters-of-opening) |
 | [Protocol : How to use Lasercut software](#protocol-how-to-use-lasercut-software) |
 | [Protocol : How to use the Lasercut TITAN](#protocol-how-to-use-the-lasercut-titan) |
-| [Protocol : TRANSFER OF SOLIDWORKS PIECE TO ONSHAPE](#protocol-transfer-of-solidworks-piece-to-onshape) |
+| [Protocol : TRANSFER OF SOLIDWORKS PIECE TO ONSHAPE](#protocol:transfer-of-solidworks-piece-to-onshape) |
 
 
 ### Protocol : Installation and connection of the hopper
