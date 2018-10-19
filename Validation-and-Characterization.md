@@ -276,7 +276,7 @@ This procedure is related to the protcol : How to use lasercut software
 #### **5.1	Description and opeating principle :** 
 Today, the use of modeling software is becoming more widespread. It begins to take an important part in the companies especially within the department of studies department. Moreover 3D printing is expanding too. But before print your creation it’s better to make your creation with wood for exemple to check for any problem before printing the final version. The following problem then appears: How to use the laser cutters in Fabliving to built your piece. This operating mode allow you to use the laser cut TITAN properly
 
-               Laser cut TITAN                                            Workplace to use the laser cut TITAN
+               Laser cut TITAN                                    Workplace to use the laser cut TITAN
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Picture%201%20mo.jpg%" width="90%"><br>
 </p>
