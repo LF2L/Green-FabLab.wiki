@@ -360,3 +360,96 @@ Protective clothing :
 
 Not applicable
 
+
+## **Protocol : How to use the Lasercut TITAN**
+
+### **1.	OBJECT**
+Operations to do to use correctly the laser cut TITAN
+
+### **2.	APPLICATION DOMAIN** 
+This procedure applies to the staff of fablivinglab and its collaborators
+
+### **3.	REFERENCES (Document (s) related to the procedure)**
+This procedure is related to the protcol : How to use lasercut software
+
+### **4.	ABBREVIATION AND DEFINITIONS** 
+/
+
+### **5.	DESCRIPTION OF THE OPERATING MODE**
+
+#### **5.1	Description and opeating principle :** 
+Today, the use of modeling software is becoming more widespread. It begins to take an important part in the companies especially within the department of studies department. Moreover 3D printing is expanding too. The following problem then appears: How to print my piece that I created on soliworks ? Indeed you have transfer your piece to an other software. Hir in the fablivinglab we use Onshape to print in 3D. This operating mode allow you to transfert your piece to Solidworks to Onshape.
+
+Once you have finished your piece on Solidworks. Go to “fichier” then “pack and go”
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+</p>
+
+This new window are now opens: 
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%202.jpg" width="90%"><br>
+</p>
+
+Include all parts and subassembly:
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%203.jpg" width="90%"><br>
+</p>
+
+Now you have to flatten the structure so that there is no file in the ZIP file
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+</p>
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+</p>
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+</p>
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+</p>
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+</p>
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+</p>
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+</p>
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+</p>
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+</p>
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+</p>
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%201.jpg" width="90%"><br>
+</p>
+
+#### **5.2.	Safety**
+
+Protective clothing :  
+		No protection required
+		
+		
+#### **5.3.	Environment**
+
+Not applicable
