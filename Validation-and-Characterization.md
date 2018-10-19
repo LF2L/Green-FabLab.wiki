@@ -452,7 +452,7 @@ Once the document is open, you can close it. The icon is updated:
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Mode%20op%2012.jpg" width="90%"><br>
 </p>
 
-The transfer is completed
+The transfer is completed.
 Warning sometimes when you open the document in Onshape, an error similar may occur:
 
 <p align="center">
