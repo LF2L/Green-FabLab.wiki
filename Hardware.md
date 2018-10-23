@@ -1,8 +1,8 @@
 | Table of Contents |
 | ------------- |
 | [CAO Model](#cao-model) |
-| [3D Printed Components](#3d-printed-components) |
 | [Laser cut Components](#laser-cut-components) |
+| [3D Printed Components](#3d-printed-components) |
 | [Prototype 1 : Modification of the materiel feed funnel](#prototype-1-modification-of-the-material-feed-funnel) |
 | [Prototype 2 : Modification of the materiel feed funnel](#prototype-2-modification-of-the-material-feed-funnel) |
 
