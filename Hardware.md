@@ -20,23 +20,31 @@ The house of quality, a part of QFD is the basic design tool of quality function
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/House%20of%20quality.png" width="90%"><br>
 </p> 
 
+Thanks to these tools we know what to consider for the CAD model.So first we focused on attach. 
+
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%20partie%20fixe.PNG" width="90%"><br>
 </p> 
+
+This piece perfectly matches the shapes of the extruder
+Then we made a piece for avoid heat transmission and we wanted something that we can change at any moment.
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%20partie%20mobile.PNG" width="90%"><br>
 </p> 
 
+And we assembled them together.
+
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Assemblage%201.PNG" width="90%"><br>
 </p> 
 
-### 3D Printed Components 
-
-
 ### Laser cut Components 
 
+
+### 3D Printed Components 
+
+Cuurently No printed components 
 
 ### Protoype 1 : Modification of the material feed funnel 
 
