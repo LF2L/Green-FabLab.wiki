@@ -36,7 +36,7 @@ Then we made a piece for avoid heat transmission and we wanted something that we
 And we assembled them together.
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Assemblage%201.PNG" width="90%"><br>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%20Assemblage.PNG" width="90%"><br>
 </p> 
 
 ### Laser cut Components 
