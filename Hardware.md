@@ -33,6 +33,12 @@ Then we made a piece for avoid heat transmission and we wanted something that we
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%20partie%20mobile.PNG" width="90%"><br>
 </p> 
 
+And we add the bindings
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%20fixation.PNG" width="90%"><br>
+</p> 
+
 And we assembled them together.
 
 <p align="center">
