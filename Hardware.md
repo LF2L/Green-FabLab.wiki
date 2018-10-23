@@ -42,7 +42,7 @@ And we add the bindings
 And we assembled them together.
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%20Assemblage.PNG" width="90%"><br>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%20Assemblage.PNG" width="50%"><br>
 </p> 
 
 ### Laser cut Components 
