@@ -13,7 +13,7 @@ Quality function deployment (QFD) is a method developed in Japan beginning in 19
 The house of quality, a part of QFD is the basic design tool of quality function deployment. It identifies and classifies customer desires, identifies the importance of those desires, identifies engineering characteristics which may be relevant to those desires, correlates the two, allows for verification of those correlations, and then assigns objectives and priorities for the system requirements
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Quality%20function%20deployment.png" width="90%"><br>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Quality%20function%20deployment.png" width="100%"><br>
 </p> 
 
 <p align="center">
