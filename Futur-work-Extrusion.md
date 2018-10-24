@@ -1,4 +1,4 @@
-The points that remain to be worked on for the extrusion process part are: 
+The points that remain to be worked on for the extrusion process part are : 
 - Roller support
 - Funnel 
 
