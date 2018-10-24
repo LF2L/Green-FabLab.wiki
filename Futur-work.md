@@ -1,7 +1,7 @@
 The points they still have to work on for the feeding part is: 
-- the cap 
-- the electrical part 
-- the feeding system 
+- The cap 
+- The electrical part 
+- The feeding system 
 
 **The cap :** it is necessary to find a plug that allows to control the flow rate so that there is no jamming. 
 
