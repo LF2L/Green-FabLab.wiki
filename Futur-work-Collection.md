@@ -1,4 +1,4 @@
-The points they still have to work on for the collection part are: 
+The points they still have to work on for the collection part are : 
 - Channeling of the feeding system to the funnel
 - Improve the winding speed of the filament 
 
