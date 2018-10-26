@@ -24,7 +24,7 @@ For this project, the extruder is the main objective of the research :
 
 <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/test1.svg" width="100%">  
 
-Storage case : 
+Stockage case : 
 
 <p align="center">
  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/stockage.PNG" width="40%">  
