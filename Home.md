@@ -41,7 +41,7 @@ PLA :
 
 **Extruder case :**
 
- <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Photo%20extrudeuse.jpg" width="40%">  
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Photo%20extrudeuse.jpg" width="70%">  
 </p>
 
 **Winder case :**
