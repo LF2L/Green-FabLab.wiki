@@ -20,6 +20,21 @@ In this research there are many different steps that are essential to consider:
 
 <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Research/global-approach.svg" width="100%">  
 
+For this project, the extruder is the main objective of the research : 
+
+<img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/test1.svg" width="100%">  
+
+Storage case : 
+
+<p align="center">
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/stockage.PNG" width="40%">  
+</p> 
+
+Forward case : 
+
+<p align="center">
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Acheminer%20.jpg" width="40%">  
+</p> 
 
 ***
 ## Preparation of the recycled material
