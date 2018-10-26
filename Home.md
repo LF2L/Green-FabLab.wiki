@@ -23,7 +23,7 @@ In this research there are many different steps that are essential to consider:
 For this project, the extruder is the main objective of the research : 
 
 <p align="center">
- <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/sch%C3%A9ma%20extrudeuse.PNG" width="40%">  
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/sch%C3%A9ma%20extrudeuse.PNG" width="100%">  
 </p> 
 
 Stockage case : 
