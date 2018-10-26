@@ -26,6 +26,8 @@ For this project, the extruder is the main objective of the research :
  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/sch%C3%A9ma%20extrudeuse.PNG" width="100%">  
 </p> 
 
+To understand each box of the diagram above, photos for each box are shown below : 
+
 **Material case :** 
 
 PLA : 
