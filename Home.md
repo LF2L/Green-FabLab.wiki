@@ -26,13 +26,34 @@ For this project, the extruder is the main objective of the research :
  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/sch%C3%A9ma%20extrudeuse.PNG" width="100%">  
 </p> 
 
-Stockage case : 
+**Material case :** 
+
+PLA : 
+<p align="center">
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/3-Eudes/GF-0061.jpg" width="40%">  
+</p>
+
+<p align="center">
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/3-Eudes/GF-0014.jpg" width="40%">  
+</p>
+
+**Extruder case :**
+
+**Winder case :**
+
+<p align="center">
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0042.jpg" width="40%">  
+</p>
+
+**Bobine case :**
+
+**Stockage case :**
 
 <p align="center">
  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/stockage.PNG" width="40%">  
 </p> 
 
-Forward case : 
+**Forward case :** 
 
 <p align="center">
  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Acheminer%20.jpg" width="40%">  
