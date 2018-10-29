@@ -52,7 +52,7 @@ And we assembled them together.
 
 Cuurently No printed components 
 
-### Protoype 1 : Modification of the material feed funnel 
+### Prototype 1 : Modification of the material feed funnel 
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Xcalibur.PNG" width="90%"><br>
@@ -82,4 +82,4 @@ The opening system consists of a plug held by a connecting rod and is held in ax
 The motor rotation is controlled by the Arduino in the control box. The Arduino activates the motor when the photoresistance present at the funnel of the extruder receives the luminous flux emitted by the LED. The program developed in the Arduino allows a motor rotation from 0° to 150° and an opening time from 0 seconds to 3 seconds.
 
 
-### Protoype 2 : Modification of the material feed funnel 
+### Prototype 2 : Modification of the material feed funnel 
