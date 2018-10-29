@@ -114,7 +114,7 @@ Apart from this piece 7, all the others have been done thanks to lasercut TITAN
 The piece 6 did not need to be realized in 3D or with the lasercut TITAN, an aluminum rod makes it possible to answer to its primary functions. We just change the diameter of the piece 7.
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%209.PNG" width="40%"><br>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%209.PNG" width="80%"><br>
 </p> 
 
 Once the assembly of the piece 5,6,7 completed, we observed a difficult rotation of the piece 7. This difficult rotation is due to the friction between the piece 7 and 5 mainly, but the weight of the piece 7 has also an influence.
