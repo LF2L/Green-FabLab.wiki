@@ -4,7 +4,7 @@
 | [Prototype 2 : Modification of the material feed funnel](#prototype-2--modification-of-the-material-feed-funnel) |
 
 
-### Prototype 1 : Modification of the material feed funnel 
+## Prototype 1 : Modification of the material feed funnel 
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Xcalibur.PNG" width="90%"><br>
@@ -34,9 +34,9 @@ The opening system consists of a plug held by a connecting rod and is held in ax
 The motor rotation is controlled by the Arduino in the control box. The Arduino activates the motor when the photoresistance present at the funnel of the extruder receives the luminous flux emitted by the LED. The program developed in the Arduino allows a motor rotation from 0° to 150° and an opening time from 0 seconds to 3 seconds.
 
 
-### Prototype 2 : Modification of the material feed funnel 
+## Prototype 2 : Modification of the material feed funnel 
 
-#### CAO Model
+### CAO Model
 
 To find the right CAD model to feed the extruder, we used 2 tools : Quality Function Deployment and house of quality.
 Quality function deployment (QFD) is a method developed in Japan beginning in 1966 to help transform the voice of the customer into engineering characteristics for a product. The original developer, described QFD as a "method to transform qualitative user demands into quantitative parameters.
@@ -50,30 +50,66 @@ The house of quality, a part of QFD is the basic design tool of quality function
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/House%20of%20quality.png" width="90%"><br>
 </p> 
 
-Thanks to these tools we know what to consider for the CAD model.So first we focused on attach. 
+Thanks to these tools, we have been able to model on Onshape (Computer Aided Design Software) a set of parts to meet the customer's needs. 
 
-<p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%20partie%20fixe.PNG" width="90%"><br>
-</p> 
+#### First modeling:
 
-This piece perfectly matches the shapes of the extruder
-Then we made a piece for avoid heat transmission and we wanted something that we can change at any moment.
+Capture 1
 
-<p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%20partie%20mobile.PNG" width="90%"><br>
-</p> 
+##### Operating principle : 
 
-And we add the bindings
+Theory: The lower part of the assembly allows attachment to the extruder.
+Piece 1 comes on the extruder. While the piece 2 is nested in the locations provided in the piece 1. They serve as anchors.
 
-<p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%20fixation.PNG" width="90%"><br>
-</p> 
+Capture 2
 
-And we assembled them together.
+Part 3 provides a feed closer to the extruder (just above the endless screw of the extruder). It fits in the piece 1. It limits the heat transfer due to conduction, which could cause a jam following several pieces of PLA that would have merged because of the heat
 
-<p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%20Assemblage.PNG" width="50%"><br>
-</p> 
-3D Printed Components
+Capture 3
 
-Laser cut Components
+The material from the feeding systems enters the upper part (part 8) of the assembly. It is then subdivided by a rotary device (part 7), which allows to convey the material in smaller quantities to the extruder. The part 7 is placed on an axis allowing free rotation (part 6). The axis is itself supported by the part 5 which allows the connection with the upper part (part 8).
+
+Capture 4
+
+Capture 5
+
+The lower and upper assembly are connected by piece 4.
+
+Capture 6
+
+#### First prototype:
+
+Capture 7
+
+Parts 5 to 7 were not assembled to the prototype for various reasons. Parts 6 and 7 being cylindrical, their realization with a laser cutter proved complicated or impossible. We have worked around the problem by 3D printing piece 7.
+
+3D Printed Components : 
+
+Piece 7 realized in 3D thanks to the Sigmax printer
+
+Capture 8
+
+The advantage of making a 3D part is that the weight is evenly distributed. The weight of the piece realize in 3D is 54 grams. For a room of this size, the weight is quite high. Which requires a greater contribution in terms of generating rotation.
+
+Laser cut Components : 
+
+Apart from this piece 7, all the others have been done thanks to lasercut TITAN
+
+The piece 6 did not need to be realized in 3D or with the lasercut TITAN, an aluminum rod makes it possible to answer to its primary functions. We just change the diameter of the piece 7.
+
+Capture 9
+
+Once the assembly of the piece 5,6,7 completed, we observed a difficult rotation of the piece 7. This difficult rotation is due to the friction between the piece 7 and 5 mainly, but the weight of the piece 7 has also an influence.
+
+For these reasons we decided not to assemble these parts together. Nevertheless we have thought about possible solutions to overcome this problem:
+- Reduce the filling of the part 7 when printing.
+- Placement of ball bearings between part 6 and 7
+- Reduce the dimensions of the part 7 to avoid contact with the part 5 (the part 5 is achieved by the laser cutter, when gluing the different parts together, the ribs can varied).
+
+#### First try :
+
+We then made a first test with this prototype. We did not use the feeding system because we wanted to adjust the PLA flow manually. In addition we could not connect the feeding system to our prototype (no driving).
+
+Link video
+
+##### Results
