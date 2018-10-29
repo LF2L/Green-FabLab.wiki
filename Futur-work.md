@@ -12,4 +12,5 @@ The points they still have to work on for the feeding part are :
 The more general points to be improved are : 
 - Automate the entire system 
 - Feed the Wiki with each improvement 
-- Perform tests to find the best parameters to obtain a filament with the right diameter. 
+- Perform tests to find the best parameters to obtain a filament with the right diameter
+- Ergonomics
