@@ -36,7 +36,7 @@ The motor rotation is controlled by the Arduino in the control box. The Arduino 
 
 ### Prototype 2 : Modification of the material feed funnel 
 
-##CAO Model
+## CAO Model
 
 To find the right CAD model to feed the extruder, we used 2 tools : Quality Function Deployment and house of quality.
 Quality function deployment (QFD) is a method developed in Japan beginning in 1966 to help transform the voice of the customer into engineering characteristics for a product. The original developer, described QFD as a "method to transform qualitative user demands into quantitative parameters.
