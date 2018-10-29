@@ -54,32 +54,46 @@ Thanks to these tools, we have been able to model on Onshape (Computer Aided Des
 
 #### First modeling:
 
-Capture 1
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%201.PNG" width="90%"><br>
+</p> 
 
 ##### Operating principle : 
 
 Theory: The lower part of the assembly allows attachment to the extruder.
 Piece 1 comes on the extruder. While the piece 2 is nested in the locations provided in the piece 1. They serve as anchors.
 
-Capture 2
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%202.PNG" width="90%"><br>
+</p> 
 
 Part 3 provides a feed closer to the extruder (just above the endless screw of the extruder). It fits in the piece 1. It limits the heat transfer due to conduction, which could cause a jam following several pieces of PLA that would have merged because of the heat
 
-Capture 3
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%203.PNG" width="90%"><br>
+</p> 
 
 The material from the feeding systems enters the upper part (part 8) of the assembly. It is then subdivided by a rotary device (part 7), which allows to convey the material in smaller quantities to the extruder. The part 7 is placed on an axis allowing free rotation (part 6). The axis is itself supported by the part 5 which allows the connection with the upper part (part 8).
 
-Capture 4
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%204.PNG" width="90%"><br>
+</p> 
 
-Capture 5
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%205.PNG" width="90%"><br>
+</p> 
 
 The lower and upper assembly are connected by piece 4.
 
-Capture 6
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%206.PNG" width="90%"><br>
+</p> 
 
 #### First prototype:
 
-Capture 7
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%207.PNG" width="90%"><br>
+</p> 
 
 Parts 5 to 7 were not assembled to the prototype for various reasons. Parts 6 and 7 being cylindrical, their realization with a laser cutter proved complicated or impossible. We have worked around the problem by 3D printing piece 7.
 
@@ -87,7 +101,9 @@ Parts 5 to 7 were not assembled to the prototype for various reasons. Parts 6 an
 
 Piece 7 realized in 3D thanks to the Sigmax printer
 
-Capture 8
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%208.PNG" width="90%"><br>
+</p> 
 
 The advantage of making a 3D part is that the weight is evenly distributed. The weight of the piece realize in 3D is 54 grams. For a room of this size, the weight is quite high. Which requires a greater contribution in terms of generating rotation.
 
@@ -97,7 +113,9 @@ Apart from this piece 7, all the others have been done thanks to lasercut TITAN
 
 The piece 6 did not need to be realized in 3D or with the lasercut TITAN, an aluminum rod makes it possible to answer to its primary functions. We just change the diameter of the piece 7.
 
-Capture 9
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%209.PNG" width="90%"><br>
+</p> 
 
 Once the assembly of the piece 5,6,7 completed, we observed a difficult rotation of the piece 7. This difficult rotation is due to the friction between the piece 7 and 5 mainly, but the weight of the piece 7 has also an influence.
 
@@ -122,17 +140,23 @@ We need to improve our system to correct this stuffing problem, and also improve
 
 #### Second modeling
 
-Capture 10
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2010.PNG" width="90%"><br>
+</p> 
 
 We thought our concept differently to overcome the problems previously encountered. While removing parts 5 to 8 because we could not test them. So we concentrated on parts 1 to 4. In the first test we found that the stuffing is located mainly in part 3. We have therefore deleted. And we modified part 4 in order to improve the passage of the PLA in this part. The new part fulfills the functions to be performed in part 3 above (The part allows a feed as close as possible to the extruder (just above the endless screw of the extruder).She comes to nest in the room 1).
 
 New piece 4 : 
 
-Capture 11
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2011.PNG" width="90%"><br>
+</p> 
 
 #### Second prototype
 
-Capture 12
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2012.PNG" width="90%"><br>
+</p> 
 
 The assembly proved difficult, it is not easy to correctly place the inclined parts.
 
