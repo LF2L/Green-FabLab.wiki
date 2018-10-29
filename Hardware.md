@@ -102,7 +102,7 @@ Parts 5 to 7 were not assembled to the prototype for various reasons. Parts 6 an
 Piece 7 realized in 3D thanks to the Sigmax printer
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%208.PNG" width="80%"><br>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%208.jpg" width="80%"><br>
 </p> 
 
 The advantage of making a 3D part is that the weight is evenly distributed. The weight of the piece realize in 3D is 54 grams. For a room of this size, the weight is quite high. Which requires a greater contribution in terms of generating rotation.
@@ -155,7 +155,7 @@ New piece 4 :
 #### Second prototype
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2012.PNG" width="40%"><br>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2012.jpg" width="40%"><br>
 </p> 
 
 The assembly proved difficult, it is not easy to correctly place the inclined parts.
