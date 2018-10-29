@@ -83,7 +83,7 @@ Capture 7
 
 Parts 5 to 7 were not assembled to the prototype for various reasons. Parts 6 and 7 being cylindrical, their realization with a laser cutter proved complicated or impossible. We have worked around the problem by 3D printing piece 7.
 
-3D Printed Components : 
+### 3D Printed Components : 
 
 Piece 7 realized in 3D thanks to the Sigmax printer
 
@@ -91,7 +91,7 @@ Capture 8
 
 The advantage of making a 3D part is that the weight is evenly distributed. The weight of the piece realize in 3D is 54 grams. For a room of this size, the weight is quite high. Which requires a greater contribution in terms of generating rotation.
 
-Laser cut Components : 
+### Laser cut Components : 
 
 Apart from this piece 7, all the others have been done thanks to lasercut TITAN
 
@@ -108,8 +108,44 @@ For these reasons we decided not to assemble these parts together. Nevertheless 
 
 #### First try :
 
-We then made a first test with this prototype. We did not use the feeding system because we wanted to adjust the PLA flow manually. In addition we could not connect the feeding system to our prototype (no driving).
+We then made a first test with this prototype. We did not use the feeding system because we wanted to adjust the PLA flow manually. In addition we could not connect the feeding system to our prototype (no connector).
 
 Link video
 
 ##### Results
+
+After pouring a significant amount of recycled PLA into our system we found a jam. Indeed, without human intervention jamming often appeared. The stuffing is located at the piece 3. Moreover with an angle of 45 ° the passage of the PLA in the piece 4 was not optimum
+
+#### Conclusion :
+
+We need to improve our system to correct this stuffing problem, and also improve the PLA passage in piece 4, so that we do not have a problem with an acute angle of the extruder more important
+
+#### Second modeling
+
+Capture 10
+
+We thought our concept differently to overcome the problems previously encountered. While removing parts 5 to 8 because we could not test them. So we concentrated on parts 1 to 4. In the first test we found that the stuffing is located mainly in part 3. We have therefore deleted. And we modified part 4 in order to improve the passage of the PLA in this part. The new part fulfills the functions to be performed in part 3 above (The part allows a feed as close as possible to the extruder (just above the endless screw of the extruder).She comes to nest in the room 1).
+
+New piece 4 : 
+
+Capture 11
+
+#### Second prototype
+
+Capture 12
+
+The assembly proved difficult, it is not easy to correctly place the inclined parts.
+
+#### Second try
+
+We then did a second test with this prototype. We did not use the feeding system because we wanted to adjust the PLA flow manually. In addition we could not connect the feeding system to our prototype (no connector).
+
+Link video
+
+##### Results 
+
+After pouring small amounts of recycled PLA into our system we found no jams but the quality of the extruded filament was not optimal. We then poured a large amount of recycled PLA and found no jams, but the quality was not better
+
+#### Conclusion 
+
+We need to do more testing to ensure the reliability of our system. Parts 1 and 4 fit together properly. Nevertheless a system of connection between the 2 parts can be envisaged.
