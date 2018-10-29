@@ -92,7 +92,7 @@ The lower and upper assembly are connected by piece 4.
 #### First prototype:
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%207.PNG" width="80%"><br>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%207.jpg" width="80%"><br>
 </p> 
 
 Parts 5 to 7 were not assembled to the prototype for various reasons. Parts 6 and 7 being cylindrical, their realization with a laser cutter proved complicated or impossible. We have worked around the problem by 3D printing piece 7.
