@@ -168,7 +168,7 @@ The assembly proved difficult, it is not easy to correctly place the inclined pa
 We then did a second test with this prototype. We did not use the feeding system because we wanted to adjust the PLA flow manually. In addition we could not connect the feeding system to our prototype (no connector).
 
 <p align="center">
-  <a href="https://drive.google.com/drive/folders/1wBBF8hO4wZZG918ckD1eqyjUVN9PeJWC">
+  <a href="https://drive.google.com/file/d/11iNuVqR1DiIIVLuGsh3_XpBtY_MuOU8E/preview">
   </a>
 </p>
 
