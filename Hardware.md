@@ -174,7 +174,6 @@ We then did a second test with this prototype. We did not use the feeding system
   <a href="https://drive.google.com/open?id=1i-JgG8OYvRVnuZOsZHGkcBW72Qj5N_5i">
    <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Thumbnails.jpg" width="70%"><br>
   </a>
-<small>Fig.1: Green FabLab at LF2L</small>
 </p>
 
 
