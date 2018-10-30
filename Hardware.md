@@ -129,7 +129,6 @@ For these reasons we decided not to assemble these parts together. Nevertheless 
 We then made a first test with this prototype. We did not use the feeding system because we wanted to adjust the PLA flow manually. In addition we could not connect the feeding system to our prototype (no connector).
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg" width="70%"><br>
   <a href="https://drive.google.com/open?id=1cOHuY-upHQYgzxWzOPdMPLvg2FUNa53q">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Thumbnails.jpg" width="70%"><br>
   </a>
