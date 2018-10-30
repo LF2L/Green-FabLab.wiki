@@ -130,7 +130,7 @@ We then made a first test with this prototype. We did not use the feeding system
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Extrusion/Extrusion-process.jpg" width="70%"><br>
-  <a href="https://drive.google.com/file/d/11iNuVqR1DiIIVLuGsh3_XpBtY_MuOU8E/preview">
+  <a href="https://drive.google.com/open?id=1cOHuY-upHQYgzxWzOPdMPLvg2FUNa53q">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Thumbnails.jpg" width="70%"><br>
   </a>
 <small>Fig.1: Green FabLab at LF2L</small>
