@@ -142,13 +142,13 @@ After pouring a significant amount of recycled PLA into our system we found a ja
 
 We need to improve our system to correct this stuffing problem, and also improve the PLA passage in piece 4, so that we do not have a problem with an acute angle of the extruder more important
 
-#### **Second modeling**
+#### Second modeling
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2010.PNG" width="40%"><br>
 </p> 
 
-We thought our concept differently to overcome the problems previously encountered. While removing parts 5 to 8 because we could not test them. So we concentrated on parts 1 to 4. In the first test we found that the stuffing is located mainly in part 3. We have therefore deleted. And we modified part 4 in order to improve the passage of the PLA in this part. The new part fulfills the functions to be performed in part 3 above (The part allows a feed as close as possible to the extruder (just above the endless screw of the extruder).She comes to nest in the room 1).
+We thought our concept differently to overcome the problems previously encountered. While removing parts 5 to 8 because we could not test them. So we concentrated on parts 1 to 4. In the first test we found that the stuffing is located mainly in part 3. We have therefore deleted. And we modified part 4 in order to improve the passage of the PLA in this part. The new part fulfills the functions to be performed in part 3 above (The part allows a feed as close as possible to the extruder (just above the endless screw of the extruder).She comes to nest in the part 1).
 
 New piece 4 : 
 
@@ -170,6 +170,27 @@ We then did a second test with this prototype. We did not use the feeding system
 
 <p align="center">
   <a href="https://drive.google.com/open?id=1i-JgG8OYvRVnuZOsZHGkcBW72Qj5N_5i">
+   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Thumbnails.jpg" width="70%"><br>
+  </a>
+</p>
+
+
+
+##### Results 
+
+After pouring small amounts of recycled PLA into our system we found no jams but the quality of the extruded filament was not optimal. We then poured a large amount of recycled PLA and found no jams, but the quality was not better
+
+#### Conclusion 
+
+We need to do more testing to ensure the reliability of our system. Parts 1 and 4 fit together properly. Nevertheless a system of connection between the 2 parts can be envisaged.
+
+
+#### Third try
+
+We then did a third test with this prototype. We did not use the feeding system because we wanted to adjust the PLA flow manually. In addition we could not connect the feeding system to our prototype (no connector).
+
+<p align="center">
+  <a href="https://drive.google.com/open?id=1iIw9BeL8RmWNIAMc1NfwTfEEKsUzLAor">
    <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Thumbnails.jpg" width="70%"><br>
   </a>
 </p>
