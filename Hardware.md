@@ -196,11 +196,14 @@ We then did a third test with this prototype. We did not use the feeding system 
 </p>
 
 
-
 ##### Results 
 
-After pouring small amounts of recycled PLA into our system we found no jams but the quality of the extruded filament was not optimal. We then poured a large amount of recycled PLA and found no jams, but the quality was not better
+A large quantity was injected to start. Then afterwards, we poured small quantity when we thought it was necessary. We got a satisfactory coil. We had 2 jams. These jams was due to piece of plastic too big. As you can see in the picture just below.
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/20181030_163527.jpg" width="40%"><br>
+</p> 
 
 #### Conclusion 
 
-We need to do more testing to ensure the reliability of our system. Parts 1 and 4 fit together properly. Nevertheless a system of connection between the 2 parts can be envisaged.
+We need to do more testing to ensure the reliability of our system. Parts 1 and 4 fit together properly. Nevertheless a system of connection between the 2 parts can be envisaged. Indeed after 1h30 of operation, we observed a lifting of the piece 4. The worm of the extruder, had ejected the plastic. The plastic was accumulated between the part 1 and 4 which to cause its raising. And we have to take care of plastic that we send to the extrusion system
