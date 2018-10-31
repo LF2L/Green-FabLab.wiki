@@ -153,7 +153,7 @@ We thought our concept differently to overcome the problems previously encounter
 New piece 4 : 
 
 <p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2011.PNG" width="40%"><br>
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2020.PNG" width="40%"><br>
 </p> 
 
 #### Second prototype
