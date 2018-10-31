@@ -89,6 +89,8 @@ The lower and upper assembly are connected by piece 4.
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%206.PNG" width="80%"><br>
 </p> 
 
+All plans available on Onshape : https://cad.onshape.com/documents/f7170a54f768e3b85758f973/w/4ca01c4252f5be39aa8df6b4/e/6c2f602fc22fa08c4576ac07
+
 #### First prototype:
 
 <p align="center">
