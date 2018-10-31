@@ -156,7 +156,7 @@ New piece 4 :
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2020.PNG" width="40%"><br>
 </p> 
 
-#### Second prototype
+#### **Second prototype**
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2015.PNG" width="40%"><br>
