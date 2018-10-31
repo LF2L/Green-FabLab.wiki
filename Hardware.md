@@ -107,7 +107,7 @@ Piece 7 realized in 3D thanks to the Sigmax printer
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2014.PNG" width="40%"><br>
 </p> 
 
-The advantage of making a 3D part is that the weight is evenly distributed. The weight of the piece realize in 3D is 54 grams. For a room of this size, the weight is quite high. Which requires a greater contribution in terms of generating rotation.
+The advantage of making a 3D part is that the weight is evenly distributed. The weight of the piece realize in 3D is 54 grams. For a piece of this size, the weight is quite high. Which requires a greater contribution in terms of generating rotation.
 
 ### Laser cut Components : 
 
