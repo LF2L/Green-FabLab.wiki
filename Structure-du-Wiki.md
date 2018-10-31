@@ -1,10 +1,10 @@
 The wiki of Green FabLab is strutured as follows:
 
 ```bash
-minimal-mistakes
-├── _sass
-|  └── minimal-mistakes
-|     ├── vendor               # vendor SCSS partials
+Wiki Green FabLab
+├── Feeding                    # This onglet presents the elements conerning the Fee
+|  └── Materials               # blablablalblablalbl
+|     ├── vendor               # blablalb
 |     |   ├── breakpoint       # media query mixins
 |     |   ├── magnific-popup   # Magnific Popup lightbox
 |     |   └── susy             # Susy grid system
