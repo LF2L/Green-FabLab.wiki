@@ -142,7 +142,7 @@ After pouring a significant amount of recycled PLA into our system we found a ja
 
 We need to improve our system to correct this stuffing problem, and also improve the PLA passage in piece 4, so that we do not have a problem with an acute angle of the extruder more important
 
-#### Second modeling
+#### **Second modeling**
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2010.PNG" width="40%"><br>
@@ -156,7 +156,7 @@ New piece 4 :
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2020.PNG" width="40%"><br>
 </p> 
 
-#### **Second prototype**
+#### Second prototype
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capture%2015.PNG" width="40%"><br>
