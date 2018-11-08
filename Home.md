@@ -4,7 +4,7 @@
  [[https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/3-projects/gf/Logo-GF.png]]
 </p>
 
-
+hola
 
 > Today, plastic recycling is essential for the environment and the ecosystem. In Fablab and companies, there is an over-consumption of plastic. This over-consumption is a risk for the environment, this risk can be eliminated through recycling and proper sorting of waste.  Thanks to the extruder and the shredder, it is possible to reuse the prototypes made with 3D printers to form filament reels with virgin or recycled plastic.
 
