@@ -112,7 +112,7 @@ Now you must import your document previously saved. So go on “Fichier” and �
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%205%20mo.jpg" width="90%"><br>
 </p>
 
-And you choice your document: 
+And you choose the document in format .DXF: 
 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/image%206%20mo.jpg" width="90%"><br>
