@@ -80,7 +80,11 @@ This procedure is related to the protcol : Using lasercut TITAN
 ### **5.	DESCRIPTION OF THE OPERATING MODE**
 
 #### **5.1	Description and opeating principle :** 
-Today, the use of modeling software is becoming more widespread. It begins to take an important part in the companies especially within the department of studies department. Moreover 3D printing is expanding too. But before print your creation it’s better to make your creation with wood for exemple to check for any problem before printing the final version. The following problem then appears: How to use the laser cutters in Fabliving to built your piece. This operating mode allow you to use the software lasercut properly.
+
+Today, the use of modeling software is becoming more widespread. It begins to take an important part in the companies especially within the department of studies department. 
+Moreover 3D printing is expanding too. But before print your creation it’s better to make your creation with wood for exemple to check for any problem before printing the final version. 
+The following problem then appears: 
+How to use the laser cutters in Fabliving to built your piece. This operating mode allow you to use the software lasercut properly.
 
 So the first step it’s to download your piece that you made on Onshape :
 
