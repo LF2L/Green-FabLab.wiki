@@ -16,7 +16,7 @@ The goal of the research is to adopt a green and sustainable approach. The plast
 In this research there are many different steps that are essential to consider:
 
 
-<img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Research/global-approach.svg" width="100%">  
+<img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Research/global-approach.png" width="100%">  
 
 For this project, the extruder is the main objective of the research : 
 
