@@ -32,4 +32,6 @@
 7. **Photos**
    1. [Alexis and Romain](https://github.com/LF2L/Green-FabLab/wiki/Photos-Alexis-and-Romain) 
    2. [Nicolas and Maxime](https://github.com/LF2L/Green-FabLab/wiki/Photos-Nicolas-and-Maxime) 
-   3. [Eudes](https://github.com/LF2L/Green-FabLab/wiki/Photos-Eudes) 
+   3. [Eudes](https://github.com/LF2L/Green-FabLab/wiki/Photos-Eudes)
+   4. [Paul / Timothee](https://github.com/LF2L/Green-FabLab/wiki/Photos-Paul---Timothee)
+
