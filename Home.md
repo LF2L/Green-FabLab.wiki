@@ -1,7 +1,7 @@
 ## Welcome to the Green FabLab wiki of the <br> Lorraine Fab Living Lab (LF2L)!
 
 
-kkk
+
 <p align="center">
  [[https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/3-projects/gf/Logo-GF.png]]
 </p>
