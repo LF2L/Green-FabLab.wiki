@@ -8,10 +8,6 @@ kkk
 
 > Today, plastic recycling is essential for the environment and the ecosystem. In Fablab and companies, there is an over-consumption of plastic. This over-consumption is a risk for the environment, this risk can be eliminated through recycling and proper sorting of waste.  Thanks to the extruder and the shredder, it is possible to reuse the prototypes made with 3D printers to form filament reels with virgin or recycled plastic.
 
-<p align="center">
- <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/imprimante%203D.PNG" width="40%">  
-</p> 
-
 
 ### Goal of the research
 The goal of the research is to adopt a green and sustainable approach. The plastic shredder and extruder are designed to produce wire coils (ideally 1.75mm in diameter) that will be reused by 3D printers. 
