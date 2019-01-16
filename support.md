@@ -1,0 +1,1 @@
+The three elements of the system (feeding, extrusion and collect) will be fix on the same structure support. The aim is to be able to move the system easily in the Green FabLab or in event area. The system is a prototype so the Green FabLab need to do demonstrate the recycling system to people. 
