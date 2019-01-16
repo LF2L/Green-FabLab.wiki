@@ -2,3 +2,5 @@ The three elements of the system (feeding, extrusion and collect) will be fix on
 
 The extrusion part takes place at the center of a wood structure as we can see on the figure bellow. 
  ![Extruder in wood structure](https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/4-Paul-Timothee/GF-LF2L-0011.jpg)
+
+The structure is put on wheels to facilitate its movement
