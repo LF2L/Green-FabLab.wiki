@@ -6,6 +6,8 @@ The extrusion part takes place at the center of a wood structure as we can see o
 The structure is put on wheels to facilitate its movement
 
 
+<p align="center">
  <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0001.jpg">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/1-Alexis-Romain/GF-0001.jpg" width="50%"/>
   </a>
+</p>
