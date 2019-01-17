@@ -47,4 +47,7 @@
   <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/4-Paul-Timothee/GF-LF2L-0015.jpg">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Students/4-Paul-Timothee/GF-LF2L-0015.jpg" width="200"/>
   </a>
+<a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/60%C2%B0.jpg">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/60%C2%B0.jpg" width="200"/>
+  </a>
 </p>  
