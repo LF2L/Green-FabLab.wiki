@@ -12,6 +12,8 @@
 
 •	Extruder/reel distance = 147cm.
 
+<img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/teste.PNG" width="50%"> 
+
 ## Parameter setting of th extruder :
 
 •	Speed = 5rpm
