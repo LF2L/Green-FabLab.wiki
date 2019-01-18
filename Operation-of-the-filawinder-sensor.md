@@ -1,6 +1,6 @@
 ## Operation of the filawinder sensor
 
-The sensor consists of one laser and four photosensitive cells.
+    The sensor consists of one laser and four photosensitive cells.
 When the filament is between the laser and the cells, it is detected and the filawinder starts up.
 
 
