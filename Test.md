@@ -36,15 +36,15 @@ Observation of operation (1)
 -	Deformation of the filament due to its own weight.
 
 
-Observation of operation (2)  increase in extruder speed
+Observation of operation (2): increase in extruder speed
 
 -	The wire is too close to the ground and is no longer detected by the photoresist: the reel no longer rotates.
 
 Note: According to the Arduino program, if the wire detected by the lowest photoresistance exits its collection field without being detected by one of the other three photoresistors, the speed of the reel must increase.
 
-Modification: We decide to change the photoresist   the collector part of the system (collection + reel) works again as planned in the initial program.
+Modification: We decide to change the photoresist; the collector part of the system (collection + reel) works again as planned in the initial program.
 
-Observation of operation (3)  variation of extruder speed
+Observation of operation (3): variation of extruder speed
 
 Speed = 8rpm. 
 
@@ -67,8 +67,7 @@ These speed variations have the effect of stirring the filament and causing it t
 Remarks/Questions
 
 •	At the exit of the extruder, the filament is pulled too quickly forward. Would it be interesting to increase the distance covered vertically before winding the filament?
-
-	If the effect of the weight of the filament and a factor of decrease in filament diameter, increasing the altitude could make the problem worse.
+If the effect of the weight of the filament and a factor of decrease in filament diameter, increasing the altitude could make the problem worse.
 
 •	Find the ideal ratio between extruder output speed and winding speed.
 
