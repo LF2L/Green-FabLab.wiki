@@ -8,6 +8,7 @@ When the filament is between the laser and the cells, it is detected and the fil
 
 ### Regulation of the filawinder speed
 
+<p align="left"> <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/ZOOM%20Cells.jpg" width="40%"> </p> 
 The four photosensitive cells are vertically aligned to allow speed regulation.
 
 The wire is detected by a cell; the rewinder starts to rotate.
