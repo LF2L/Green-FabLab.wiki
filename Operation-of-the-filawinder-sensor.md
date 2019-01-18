@@ -6,7 +6,7 @@ When the filament is between the laser and the cells, it is detected and the fil
 
 <p align="center"> <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capteur%20de%20pr%C3%A9sence%20fil%20(Diodes).jpg" width="40%"> </p> 
 
-<p align="center"> ### Regulation of the filawinder speed </p> 
+### Regulation of the filawinder speed 
 
 <p align="center"> <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/ZOOM%20Cells.jpg" width="30%"> </p> 
 
