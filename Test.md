@@ -1,4 +1,4 @@
-Position of the system equipment:
+## Position of the system equipment:
 
 •	Extruder inclined at 60°, Δ extruder/ground outlet = 45,5 cm.
 
@@ -12,7 +12,7 @@ Position of the system equipment:
 
 •	Extruder/reel distance = 147cm.
 
-Parameter setting of th extruder :
+## Parameter setting of th extruder :
 
 •	Speed = 5rpm
 
@@ -24,19 +24,19 @@ Parameter setting of th extruder :
 
 •	Fan = 100%
 
-Start-up 
+## Start-up 
 
 Each time the extruder is started (initially cold), its speed is 33rpm (maximum speed) and gradually decreases to the desired speed.
 
 
-Observation of operation (1)
+## Observation of operation (1)
 
 -	The reel rotates too fast in relation to the extruder's wire output speed. This has the effect of creating a tension on the filament, which is still deformable, resulting in a decrease in diameter.
 
 -	Deformation of the filament due to its own weight.
 
 
-Observation of operation (2): increase in extruder speed
+## Observation of operation (2): increase in extruder speed
 
 -	The wire is too close to the ground and is no longer detected by the photoresist: the reel no longer rotates.
 
@@ -44,7 +44,7 @@ Note: According to the Arduino program, if the wire detected by the lowest photo
 
 Modification: We decide to change the photoresist; the collector part of the system (collection + reel) works again as planned in the initial program.
 
-Observation of operation (3): variation of extruder speed
+## Observation of operation (3): variation of extruder speed
 
 Speed = 8rpm. 
 
@@ -64,7 +64,7 @@ The reel rotates smoothly. Since the speed at the exit of the extruder is relati
 The reel increases its speed to catch up, decreases it (having returned to the sensor), then increases it again. 
 These speed variations have the effect of stirring the filament and causing it to undergo an unacceptable tension. 
 
-Remarks/Questions
+## Remarks/Questions
 
 •	At the exit of the extruder, the filament is pulled too quickly forward. Would it be interesting to increase the distance covered vertically before winding the filament?
 If the effect of the weight of the filament and a factor of decrease in filament diameter, increasing the altitude could make the problem worse.
