@@ -6,9 +6,9 @@ When the filament is between the laser and the cells, it is detected and the fil
 
 <p align="center"> <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Capteur%20de%20pr%C3%A9sence%20fil%20(Diodes).jpg" width="40%"> </p> 
 
-### Regulation of the filawinder speed 
+### Regulation of the filawinder speed
 
-<p align="center"> <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/ZOOM%20Cells.jpg" width="30%"> </p> 
+<p align="center"> <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/ZOOM%20Cells.jpg" width="20%"> </p> 
 
 The four photosensitive cells are vertically aligned to allow speed regulation.
 
@@ -22,12 +22,11 @@ If, on the other hand, the rewinder is now faster than the wire exit, it will ri
 
 The idea of the system is to regulate the winding of the wire so that it never touches the ground (winding too slow) and is not deformed (winding too fast). 
 
-### Exceptional cases
+### __Exceptional cases__
 
 The system is supposed to keep the wire in the middle of the cells, but some exceptional events (jerks, sudden stops,...) can cause the wire to exit.
 
-There are two scenarios:
-
--If the wire comes out from above then the reel stops completely until the yarn is detected again.
--If the wire comes out from below then the reel accelerates until the yarn is detected again.
+There are two scenarios : 
+- If the wire comes out from above then the reel stops completely until the wire is detected again.
+- If the wire comes out from below then the reel accelerates until the wire is detected again.
 
