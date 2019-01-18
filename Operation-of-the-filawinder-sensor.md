@@ -21,3 +21,13 @@ If the speed at the extruder exit is higher than the winding speed, the wire wil
 If, on the other hand, the rewinder is now faster than the wire exit, it will rise, be detected by the top cell and the rewinder will then slow down.
 
 The idea of the system is to regulate the winding of the wire so that it never touches the ground (winding too slow) and is not deformed (winding too fast). 
+
+### Exceptional cases
+
+The system is supposed to keep the wire in the middle of the cells, but some exceptional events (jerks, sudden stops,...) can cause the wire to exit.
+
+There are two scenarios:
+
+-If the wire comes out from above then the reel stops completely until the yarn is detected again.
+-If the wire comes out from below then the reel accelerates until the yarn is detected again.
+
