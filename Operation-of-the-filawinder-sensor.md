@@ -9,8 +9,13 @@ When the filament is between the laser and the cells, it is detected and the fil
 ### Regulation of the filawinder speed
 
 The four photosensitive cells are vertically aligned to allow speed regulation.
+
 The wire is detected by a cell; the rewinder starts to rotate.
+
 If the speed at the extruder exit is higher than the winding speed, the wire will go down, it is then detected by the cell below and the rewinder accelerates.
+
  If the extruder output speed is higher again, the logic is the same.
+
 If, on the other hand, the rewinder is now faster than the wire exit, it will rise, be detected by the top cell and the rewinder will then slow down.
+
 The idea of the system is to regulate the winding of the wire so that it never touches the ground (winding too slow) and is not deformed (winding too fast).
