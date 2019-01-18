@@ -30,6 +30,7 @@
 7. [Safety](https://github.com/LF2L/Green-FabLab/wiki/Safety)
    1. [Laws and standards](https://github.com/LF2L/Green-FabLab/wiki/Laws-and-standards)
    2. [Extrusion Safety](https://github.com/LF2L/Green-FabLab/wiki/Extrusion-safety) 
+8. [Test](https://github.com/LF2L/Green-FabLab/wiki/Test)
 
 8. **Photos**
    1. [Alexis and Romain](https://github.com/LF2L/Green-FabLab/wiki/Photos-Alexis-and-Romain) 
