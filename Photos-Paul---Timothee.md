@@ -59,10 +59,6 @@
 <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Enrouleur%20%2B%20capteur%202.jpg">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Enrouleur%20%2B%20capteur%202.jpg" width="200"/>
   </a>
-<a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Enrouleur%20%2B%20capteur%202.jpg">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Enrouleur%20%2B%20capteur%202.jpg" width="200"/>
-  </a>
-
 <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Ensemble%20Test1.jpg">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Ensemble%20Test1.jpg" width="200"/>
   </a>
