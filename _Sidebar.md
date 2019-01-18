@@ -19,7 +19,7 @@
    1. [Materials](https://github.com/LF2L/Green-FabLab/wiki/Materials-Colletion) 
    2. [Protocol](https://github.com/LF2L/Green-FabLab/wiki/Protocol-Collection)  
    3. [Futur work](https://github.com/LF2L/Green-FabLab/wiki/Futur-work-Collection) 
-   4. [Operation of the filawinder](https://github.com/LF2L/Green-FabLab/wiki/Operation-of-the-filawinder-sensor)
+   4. [Sensor operation](https://github.com/LF2L/Green-FabLab/wiki/Operation-of-the-filawinder-sensor)
 
 4. [Structure support](https://github.com/LF2L/Green-FabLab/wiki/Structure-support)
 
