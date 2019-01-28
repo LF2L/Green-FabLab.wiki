@@ -92,6 +92,7 @@
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Bourrage.png" width="200"/>
 <a href="https://raw.githubusercontent.com/LF2L/Green-FabLab/master/Images/Photos/CheminGranule.MOV">
   <img src="https://raw.githubusercontent.com/LF2L/Green-FabLab/master/Images/Photos/CheminGranule.MOV" width="200"/>
-<a href="">
-  <img src="" width="200"/>
+<a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Entr%C3%A9eExtruboisTest.jpg">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Entr%C3%A9eExtruboisTest.jpg" width="200"/>
+
 </p>  
