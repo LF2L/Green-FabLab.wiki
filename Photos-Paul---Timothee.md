@@ -96,4 +96,6 @@
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Entr%C3%A9eExtruboisTest.jpg" width="200"/>
 <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/PremierEssai.jpg">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/PremierEssai.jpg" width="200"/>
+<a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/NouvellebaseEntonnoirbois.jpg">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/NouvellebaseEntonnoirbois.jpg" width="200"/>
 </p>  
