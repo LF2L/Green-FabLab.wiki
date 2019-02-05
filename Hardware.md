@@ -217,3 +217,27 @@ We need to do more testing to ensure the reliability of our system. Parts 1 and 
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Enr%C3%A9eeExtru.PNG" width="20%"><br>
 </p> 
+This is the part that will be placed as close as possible to the extruder. The only connection points are at the fixing screws on either side of the worm. 
+
+We decided to limit the contact points between the part and the extruder to avoid thermal conductivity, so that the PLA granules do not melt before passing through the heating collars.
+
+Once the part has been modeled on SolidWorks, it is exported to the "Cura" software. This program is required to print a part with the Sigmax printer.
+
+#### Realization of the "funnel" part
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Entonnoir01.PNG" width="30%"><br>
+
+This part is necessary to allow vertical insertion of material when the extruder is oriented at 60°.
+
+We have designed its shape so that the PLA pellets are oriented primarily towards the rear part of the auger.
+
+#### First test
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/2pieceplastiquesmont%C3%A9es.jpg" width="40%"><br>
+</p> 
+
+We tried to launch the extruder by assigning a value of 20°c for T2 and T3. By conduction, T2 and T3 are never maintained at 20°c. The extruder then goes into safety. 
+During normal operation, we realize that after about 30 minutes, our parts made in 3D printing deform. We notice that the stainless steel fixing screws are very hot. 
+
