@@ -102,4 +102,7 @@
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/NouvelleTr%C3%A9mie.jpg" width="200"/>
 <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/NouvelleTr%C3%A9miemont%C3%A9e.jpg">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/NouvelleTr%C3%A9miemont%C3%A9e.jpg" width="200"/>
+
+<img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Enr%C3%A9eeExtru.PNG">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Enr%C3%A9eeExtru.PNG" width="200"/>
 </p>  
