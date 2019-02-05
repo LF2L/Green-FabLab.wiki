@@ -245,3 +245,12 @@ So we decided to make the same piece of wood.
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Entr%C3%A9eExtrubois.jpg" width="40%"><br>
 </p> 
+
+In order to avoid any contact of parts with the fixing screw, we widen the diameter of the funnel holes.
+
+This expansion combined with the deformations caused by thermal transfer weakened the part, which eventually broke.
+
+We decided to reproduce a wooden base using a laser cutting machine.
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/NouvellebaseEntonnoirbois.jpg" width="40%"><br>
+</p> 
