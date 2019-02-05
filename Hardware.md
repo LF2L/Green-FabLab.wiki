@@ -252,3 +252,4 @@ We decided to reproduce a wooden base using a laser cutting machine.
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/NouvellebaseEntonnoirbois.jpg" width="40%"><br>
 </p> 
+
