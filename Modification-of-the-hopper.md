@@ -5,13 +5,14 @@ The "stepper and piston motor" system designed by the previous trainees seems to
 </p> 
 
  ##### Our objective is therefore to review the aesthetics of this part
-
-<p align="center">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Arri%C3%A8remoteur.jpg" width="30%"><br>
-</p> 
-  The motor has been placed on the back side of the panel supporting the feeding part
-
 <p align="center">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Boxvide.jpg" width="30%"><br>
 </p> 
 A serrated box has been added around the piston system to prevent external elements from disrupting the assembly's operation. The front face of this box was made of transparent plexiglass, which gives the user a view of the extruder feeding process.
+
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Arri%C3%A8remoteur.jpg" width="30%"><br>
+</p> 
+
+  The motor has been placed on the back side of the panel supporting the feeding part
