@@ -33,3 +33,8 @@ Two hinges, made in 3D printing, allow the entire feeding system to be fixed to 
 </p> 
 
 This allows the system to alternate between an operating position and a rest position that reduces space requirements.
+
+### Final system; front view
+<p align="center">
+<img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Propre01.jpg" width="60%"><br>
+</p> 
