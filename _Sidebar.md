@@ -3,7 +3,7 @@
 1. [Feeding](https://github.com/LF2L/Green-FabLab/wiki/Feeding)
    1. [Materials](https://github.com/LF2L/Green-FabLab/wiki/Materials) 
    2. [Hardware](https://github.com/LF2L/Green-FabLab/wiki/Hardware)
-   3. [Modification of the hopper] (https://github.com/LF2L/Green-FabLab/wiki/Modification-of-the-hopper)
+   3. [Modification of the hopper](https://github.com/LF2L/Green-FabLab/wiki/Modification-of-the-hopper)
    4. [Electrical](https://github.com/LF2L/Green-FabLab/wiki/Electrical)
    5. [Software](https://github.com/LF2L/Green-FabLab/wiki/Software)
    6. [Validation and Characterization](https://github.com/LF2L/Green-FabLab/wiki/Validation-and-Characterization)
