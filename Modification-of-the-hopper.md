@@ -23,7 +23,8 @@ A serrated box has been added around the piston system to prevent external eleme
 
 We added an additional connecting rod between the engine shaft and the piston to ensure a better piston stroke.
 <p float="left">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Charposition01.jpg" width="25%"><br> 
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/VraiCharni%C3%A8re.jpg" width="25%"><br>
+    <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Charposition01.jpg">
+<img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Charposition01.jpg" width="25%"><br> </a>
+  <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/VraiCharni%C3%A8re.jpg"> <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/VraiCharni%C3%A8re.jpg" width="25%"><br></a>
 </p> 
 Two hinges, made in 3D printing, allow the entire feeding system to be fixed to the structure in which the extruder is placed.
