@@ -113,8 +113,8 @@
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Propre.jpg" width="200"/>
 <a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Newbielle.jpg">
   <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Newbielle.jpg" width="200"/>
-<a href="">
-  <img src="" width="200"/>
+<a href="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Boxvide.jpg">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Boxvide.jpg" width="200"/>
 <a href="">
   <img src="" width="200"/>
 </p>  
