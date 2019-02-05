@@ -241,3 +241,7 @@ We have designed its shape so that the PLA pellets are oriented primarily toward
 We tried to launch the extruder by assigning a value of 20°c for T2 and T3. By conduction, T2 and T3 are never maintained at 20°c. The extruder then goes into safety. 
 During normal operation, we realize that after about 30 minutes, our parts made in 3D printing deform. We notice that the stainless steel fixing screws are very hot. 
 
+So we decided to make the same piece of wood.
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Entr%C3%A9eExtrubois.jpg" width="40%"><br>
+</p> 
