@@ -16,3 +16,10 @@ A serrated box has been added around the piston system to prevent external eleme
 </p> 
 
   The motor has been placed on the back side of the panel supporting the feeding part
+
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Newbielle01.jpg" width="30%"><br>
+</p> 
+
+We added an additional connecting rod between the engine shaft and the piston to ensure a better piston stroke.
