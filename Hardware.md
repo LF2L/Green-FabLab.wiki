@@ -210,6 +210,10 @@ A large quantity was injected to start. Then afterwards, we poured small quantit
 
 We need to do more testing to ensure the reliability of our system. Parts 1 and 4 fit together properly. Nevertheless a system of connection between the 2 parts can be envisaged. Indeed after 1h30 of operation, we observed a lifting of the piece 4. The worm of the extruder, had ejected the plastic. The plastic was accumulated between the part 1 and 4 which to cause its raising. And we have to take care of plastic that we send to the extrusion system
 
-## Prototype 3 
+## Prototype 3 : Modification of the material feed funnel 
 
+#### Realization of the "Extruder Entry" part
 
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Enr%C3%A9eeExtru.PNG" width="20%"><br>
+</p> 
