@@ -2,7 +2,7 @@
 | ------------- |
 | [Prototype 1 : Modification of the material feed funnel](#prototype-1--modification-of-the-material-feed-funnel) |
 | [Prototype 2 : Modification of the material feed funnel](#prototype-2--modification-of-the-material-feed-funnel) |
-
+| [Prototype 3 : Modification of the material feed funnel](#prototype-3--modification-of-the-material-feed-funnel) |
 
 ## Prototype 1 : Modification of the material feed funnel 
 
@@ -209,3 +209,7 @@ A large quantity was injected to start. Then afterwards, we poured small quantit
 #### Conclusion 
 
 We need to do more testing to ensure the reliability of our system. Parts 1 and 4 fit together properly. Nevertheless a system of connection between the 2 parts can be envisaged. Indeed after 1h30 of operation, we observed a lifting of the piece 4. The worm of the extruder, had ejected the plastic. The plastic was accumulated between the part 1 and 4 which to cause its raising. And we have to take care of plastic that we send to the extrusion system
+
+## Prototype 3 
+
+
