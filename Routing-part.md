@@ -9,9 +9,18 @@ There is no indication that the "feeding" part will ever be located in the exact
 </p> 
 After several researches, we opted for a routing system based on a technique used in the building industry. An assembly of severed cones connected by rods, allowing the system a certain degree of freedom in space.
 
-<p float="left">
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Precone.jpg" width="30%"><br>
-  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Pr%C3%A9cone2.jpg" width="30%"><br>
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Miseenpage1.png" width="80%"><br>
 </p> 
 
 The upper part of our routing system is integrated into the lower part of the crenelated box of the "piston engine" part.
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/DernierCone.jpg" width="30%"><br>
+</p> 
+A part made in 3D printing is fixed on the funnel. This serves as a transition between the routing part and the funnel part. 
+
+<p align="center">
+  <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Dernierconevitre.jpg" width="30%"><br>
+</p> 
+An opening covered with transparent plexiglass allows a visual control of the routing.
