@@ -19,5 +19,5 @@ In order to overcome this problem, we have decided to make a sieve to ensure tha
 The sieve has 4mm diameter holes spaced 1mm apart. Some pieces would be likely to pass despite their problematic shapes. We have therefore equipped the screen with two grids to increase the chances of retaining them.
 
 <p align="center">
- <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Fooorme.PNG" width="60%">  
+ <img src="https://github.com/LF2L/Green-FabLab/blob/master/Images/Photos/Tamisgr.PNG" width="60%">  
 </p>
