@@ -14,7 +14,6 @@
 
 2. [Extrusion process](https://github.com/LF2L/Green-FabLab/wiki/Extrusion)
    1. [Materials](https://github.com/LF2L/Green-FabLab/wiki/Materials-Extrusion)
-   2. [Protocol](https://github.com/LF2L/Green-FabLab/wiki/Protocol) 
    3. [Maintenance](https://github.com/LF2L/Green-FabLab/wiki/Maintenance) 
    4. [Futur work](https://github.com/LF2L/Green-FabLab/wiki/Futur-work-Extrusion)
 
