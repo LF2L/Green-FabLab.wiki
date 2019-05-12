@@ -1,7 +1,5 @@
 ## Welcome to the Green FabLab wiki of the <br> Lorraine Fab Living Lab (LF2L)!
 
-
-
 <p align="center">
  [[https://github.com/LF2L/lf2l.github.io/blob/source/assets/images/3-projects/gf/Logo-GF.png]]
 </p>
@@ -10,7 +8,8 @@
 
 
 ### Goal of the research
-The goal of the research is to adopt a green and sustainable approach. The plastic shredder and extruder are designed to produce wire coils (ideally 1.75mm in diameter) that will be reused by 3D printers. 
+The goal of the research is to adopt a green and sustainable approach. 
+The plastic shredder and extruder are designed to produce wire coils (ideally 1.75mm in diameter) that will be reused by 3D printers. 
 In this research there are many different steps that are essential to consider:
 
 
