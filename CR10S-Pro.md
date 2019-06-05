@@ -1,0 +1,3 @@
+# **Introduction**
+
+Aujourd'hui l'impression 3D prend de l’ampleur au sein de notre société, elle est utilisée aussi bien comme loisir que professionnellement. Cependant ce l'impression d'un objet peut échouée pour différentes raisons ce qui produit des déchets. Afin de réduire au maximum ces déchets le Green Fablab à un projet de recyclage. Ce projet consiste à broyer les déchets afin de réaliser une nouvelle impression 3D grâce à une imprimante 3D et une extrudeuse. 
